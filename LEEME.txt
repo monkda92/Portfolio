@@ -1,0 +1,25 @@
+PORTAFOLIO MONCADA - RESPONSIVE + AUDIOVISUALES
+
+Vista previa:
+1. Extrae la carpeta portfolio_responsive_work.
+2. Abre index.html en Chrome o en otro navegador moderno.
+3. Usa el selector superior para probar escritorio, tablet y móvil.
+4. En el portafolio, abre la tarjeta Audiovisuales y despliega el proyecto que quieras revisar.
+5. Haz clic en cualquier fotografía para ampliarla. Usa las flechas o las teclas izquierda/derecha para navegar dentro de cada proyecto.
+
+Proyectos audiovisuales incluidos:
+- Cobertura fotográfica, protestas 2017 · Runrunes: 22 fotografías locales optimizadas.
+- Cobertura Nazareno de San Pablo · El Diario: 1 imagen enlazada desde el reportaje.
+- Tradición de los Palmeros de Chacao · El Diario: 1 imagen enlazada desde el reportaje.
+- Drag Queen en Venezuela · El Diario: 6 imágenes enlazadas desde el reportaje.
+
+IMPORTANTE SOBRE LAS FOTOGRAFÍAS DE EL DIARIO:
+Las imágenes de las tres publicaciones se incorporaron mediante sus URLs públicas porque el entorno de edición no permitió descargarlas como archivos locales. Por eso, esas galerías requieren conexión a internet y dependen de que El Diario mantenga disponibles esas URLs. Si alguna imagen externa no carga, se mostrará un aviso en su lugar. La galería local de Protestas 2017 sí viaja dentro de este ZIP.
+
+Cada proyecto incluye un enlace al reportaje original. Los créditos fotográficos se conservan según aparecen en las publicaciones.
+
+Archivos principales:
+- index.html: simulador de resoluciones.
+- portfolio.html: página del portafolio.
+- estilos.css: estilos y adaptación responsive.
+- script.js: navegación, interacciones, modal y visor fotográfico.
