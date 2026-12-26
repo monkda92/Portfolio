@@ -503,11 +503,10 @@ details[open] summary img{transform:rotate(180deg)}
   .work-head p{font-size:9px;gap:8px;align-self:flex-end;padding-bottom:3px}
   .work-head p img{width:13px;height:13px}
   .grid{grid-template-columns:minmax(0,1fr);grid-template-areas:none;grid-auto-rows:unset;gap:12px}
-  .card{grid-column:1!important;grid-row:auto!important;min-height:0;padding:22px;height:clamp(218px,63vw,258px)}
+  .card{grid-column:1!important;grid-row:auto!important;min-height:0;padding:22px;height:clamp(180px,54vw,220px)}
   .card:not([data-open])::before{top:18px;right:18px}
   .card:not([data-open]) .c-bottom::after{right:22px;bottom:22px}
   .c-web,.c-diseno,.c-audio,.c-ux,.c-info{grid-area:auto}
-  .c-audio{height:clamp(330px,105vw,410px)}
   .c-title{font-size:clamp(24px,7vw,28px);line-height:1.1;letter-spacing:-.5px}
   .num{font-size:9px}
   .c-bottom{font-size:9px}
