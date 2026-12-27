@@ -95,13 +95,20 @@ document.querySelectorAll('#modal-audio .photo-gallery').forEach(gallery => {
   moreButton.setAttribute('aria-expanded', 'false');
 
   photos.slice(8).forEach(photo => { photo.hidden = true; });
-  gallery.insertAdjacentElement('afterend', moreButton);
+  // El botón ocupa la celda vacía que correspondería a la novena fotografía.
+  gallery.appendChild(moreButton);
 
   moreButton.addEventListener('click', () => {
     const expanded = moreButton.getAttribute('aria-expanded') === 'true';
     photos.slice(8).forEach(photo => { photo.hidden = expanded; });
     moreButton.setAttribute('aria-expanded', String(!expanded));
     moreButton.textContent = expanded ? 'Ver más' : 'Ver menos';
+
+    if (expanded) {
+      gallery.appendChild(moreButton);
+    } else {
+      gallery.insertAdjacentElement('afterend', moreButton);
+    }
   });
 });
 
