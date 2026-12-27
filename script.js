@@ -352,3 +352,113 @@ document.addEventListener('keydown', e => {
     showInfoThumb(activeInfoIndex + 1);
   }
 });
+
+
+// Privacidad: consentimiento analítico y carga de GTM solo después de aceptar.
+const CONSENT_STORAGE_KEY = 'portfolio_analytics_consent';
+const GTM_CONTAINER_ID = 'GTM-PF5GSGM7';
+const consentBanner = document.getElementById('cookie-consent');
+const acceptConsentButton = document.querySelector('[data-consent-accept]');
+const rejectConsentButton = document.querySelector('[data-consent-reject]');
+const cookieSettingsButton = document.querySelector('[data-cookie-settings]');
+let gtmLoaded = false;
+
+function hasAnalyticsConsent() {
+  try {
+    return localStorage.getItem(CONSENT_STORAGE_KEY) === 'accepted';
+  } catch (error) {
+    return false;
+  }
+}
+
+function updateConsent(analyticsGranted) {
+  window.gtag('consent', 'update', {
+    analytics_storage: analyticsGranted ? 'granted' : 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    functionality_storage: 'granted',
+    security_storage: 'granted'
+  });
+  window.dataLayer.push({
+    event: 'privacy_consent_update',
+    analytics_storage: analyticsGranted ? 'granted' : 'denied'
+  });
+}
+
+function loadGoogleTagManager() {
+  if (gtmLoaded) return;
+  gtmLoaded = true;
+  window.dataLayer.push({
+    'gtm.start': new Date().getTime(),
+    event: 'gtm.js'
+  });
+  const gtmScript = document.createElement('script');
+  gtmScript.async = true;
+  gtmScript.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM_CONTAINER_ID;
+  document.head.appendChild(gtmScript);
+}
+
+function saveConsent(analyticsGranted) {
+  try {
+    localStorage.setItem(CONSENT_STORAGE_KEY, analyticsGranted ? 'accepted' : 'rejected');
+  } catch (error) {
+    // Si el navegador bloquea localStorage, la elección se aplica durante esta visita.
+  }
+  updateConsent(analyticsGranted);
+  if (analyticsGranted) loadGoogleTagManager();
+  consentBanner.hidden = true;
+}
+
+if (hasAnalyticsConsent()) {
+  updateConsent(true);
+  loadGoogleTagManager();
+} else {
+  consentBanner.hidden = false;
+}
+
+acceptConsentButton.addEventListener('click', () => saveConsent(true));
+rejectConsentButton.addEventListener('click', () => saveConsent(false));
+
+cookieSettingsButton.addEventListener('click', () => {
+  consentBanner.hidden = false;
+  acceptConsentButton.focus();
+});
+
+// Eventos del portafolio: solo se envían después de aceptar analíticas.
+function trackPortfolioEvent(eventName, parameters = {}) {
+  if (!hasAnalyticsConsent()) return;
+  window.dataLayer.push({ event: eventName, ...parameters });
+}
+
+document.addEventListener('click', event => {
+  const target = event.target.closest('a, button');
+  if (!target) return;
+
+  const categoryCard = target.closest('.card');
+  if (categoryCard) {
+    const category = [...categoryCard.classList].find(name => name.startsWith('c-')) || 'sin_categoria';
+    trackPortfolioEvent('category_click', { category });
+  }
+
+  if (target.matches('[data-open]')) {
+    trackPortfolioEvent('project_open', { project_group: target.dataset.open });
+  }
+
+  if (target.matches('.info-thumb')) {
+    trackPortfolioEvent('project_open', {
+      project_name: target.dataset.proyecto || target.dataset.titulo || 'proyecto'
+    });
+    trackPortfolioEvent('gallery_open', { gallery_type: 'infografia' });
+  } else if (target.matches('.photo-thumb')) {
+    trackPortfolioEvent('gallery_open', { gallery_type: 'fotografia' });
+  }
+
+  if (target.matches('a[href^="mailto:"]')) {
+    trackPortfolioEvent('contact_click', { contact_method: 'email' });
+  }
+
+  if (target.matches('a[href*="linkedin.com"]')) {
+    trackPortfolioEvent('linkedin_click', { link_url: target.href });
+  }
+});
