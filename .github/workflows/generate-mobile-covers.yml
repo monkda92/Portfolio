@@ -62,11 +62,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet; then
+          git add -f assets/*-mobile.webp assets/audiovisuales/Cucuta/4-mobile.webp
+          if git diff --cached --quiet; then
             echo "Mobile cover images are already up to date."
             exit 0
           fi
-          git add assets
           git commit -m "Add responsive mobile cover images"
           git pull --rebase origin main
           git push
