@@ -225,6 +225,9 @@ document.querySelectorAll('.info-thumb').forEach(thumb => {
     document.getElementById('iv-proyecto').textContent = proyecto;
     document.getElementById('iv-texto').textContent = texto;
     document.getElementById('iv-link').href = link;
+    const credito = document.getElementById('iv-credito');
+    credito.textContent = thumb.dataset.credito || '';
+    credito.hidden = !thumb.dataset.credito;
     ivFigure.classList.remove('is-zoomed');
     openDialogSmooth(infoViewer);
   });
