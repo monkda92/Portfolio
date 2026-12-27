@@ -243,7 +243,13 @@ ul{list-style:none}
   transition:opacity .28s var(--ease-flow),transform .32s var(--ease-flow);
 }
 @media (hover:hover){
-  .grid:has(.card:hover) .card:not(:hover){opacity:.42}
+  /* Al pasar el ratón: las demás tarjetas oscurecen la foto, pero el texto sigue legible */
+  .card .bg{transition:transform .55s var(--ease-flow),filter .4s var(--ease-flow),opacity .32s var(--ease-flow)}
+  .card .c-top{transition:opacity .32s var(--ease-flow)}
+  .card .c-bottom{transition:color .28s var(--ease-flow),opacity .32s var(--ease-flow)}
+  .grid:has(.card:hover) .card:not(:hover){border-color:#ffffff66}
+  .grid:has(.card:hover) .card:not(:hover) .bg{opacity:.38}
+  .grid:has(.card:hover) .card:not(:hover) :is(.c-top,.c-bottom){opacity:.82}
   .card[data-open]:hover{transform:translateY(-3px);box-shadow:0 16px 36px #00000080}
   .card[data-open]:hover .bg{transform:scale(1.06)}
   .card[data-open]:hover .c-bottom{color:#fff}
