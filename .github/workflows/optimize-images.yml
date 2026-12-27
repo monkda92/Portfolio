@@ -118,3 +118,5 @@ jobs:
           git add assets
           git commit -m "Optimize portfolio image assets"
           git push
+
+# Start optimization on the next push.
