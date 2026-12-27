@@ -181,7 +181,7 @@ ul{list-style:none}
 
 /* 05 / Audiovisuales — Evento Tocame */
 .c-audio{grid-column:10/span 3;grid-row:1/span 2}
-.c-audio .bg{object-position:center 26%;filter:brightness(.95) contrast(1.05)}
+.c-audio .bg{object-position:center center;filter:brightness(.95) contrast(1.05)}
 .c-audio::after{background:linear-gradient(#00000066,#000000b8),linear-gradient(170deg,#7423168c,#44130b99 48%,#110908cc)}
 
 /* 03 / UX/UI — Mockup PagaYa Caroní */
