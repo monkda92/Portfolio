@@ -204,8 +204,22 @@ document.querySelectorAll('.info-thumb').forEach(thumb => {
   thumb.addEventListener('click', () => {
     const { full, titulo, meta, proyecto, texto, link } = thumb.dataset;
     const img = document.getElementById('iv-img');
-    img.src = full;
-    img.alt = thumb.querySelector('img').alt;
+    const frame = document.getElementById('iv-embed');
+    const { embed } = thumb.dataset;
+    infoViewer.classList.toggle('is-embed', Boolean(embed));
+    img.hidden = Boolean(embed);
+    frame.hidden = !embed;
+    ivFigure.classList.remove('is-wide');
+    if (embed) {
+      img.removeAttribute('src');
+      frame.title = titulo;
+      frame.src = embed;
+    } else {
+      frame.removeAttribute('src');
+      img.onload = () => ivFigure.classList.toggle('is-wide', img.naturalWidth > img.naturalHeight);
+      img.src = full;
+      img.alt = thumb.querySelector('img').alt;
+    }
     document.getElementById('iv-titulo').textContent = titulo;
     document.getElementById('iv-meta').textContent = meta;
     document.getElementById('iv-proyecto').textContent = proyecto;

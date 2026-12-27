@@ -175,7 +175,7 @@
         <button type="button" class="card c-info" data-open="modal-info" aria-haspopup="dialog">
           <img class="bg" src="assets/info-mapa-razeti-ajustada_mesa-de-trabajo-1-copia-4096x6886.jpeg" alt="">
           <span class="c-top"><span class="num mono">04 / Data</span><span class="c-title">Infografía.</span></span>
-          <span class="c-bottom mono">1 infografía<img src="assets/flecha-card-data.svg" alt=""></span>
+          <span class="c-bottom mono">5 infografías<img src="assets/flecha-card-data.svg" alt=""></span>
         </button>
       </div>
     </div>
@@ -331,13 +331,53 @@
       <img src="assets/info-mapa-razeti-ajustada_mesa-de-trabajo-1-copia-4096x6886.jpeg" alt="Infografía Respuesta tardía." loading="lazy" decoding="async">
       <span>Respuesta tardía</span>
     </button>
+    <button type="button" class="info-thumb"
+      data-full="assets/infografias/covid-19/contagios-y-muertes.png"
+      data-titulo="Contagios y muertes por mes"
+      data-meta="2021 · Runrun.es"
+      data-proyecto="COVID-19 en Venezuela: la pandemia de la opacidad"
+      data-link="https://alianza.shorthandstories.com/Covid-19-en-Venezuela/index.html"
+      data-texto="Barras diarias de contagios y muertes reportados en Venezuela entre marzo de 2020 y marzo de 2021.">
+      <img src="assets/infografias/covid-19/contagios-y-muertes.png" alt="Infografía: Contagios y muertes por mes." loading="lazy" decoding="async">
+      <span>Contagios y muertes por mes</span>
+    </button>
+    <button type="button" class="info-thumb"
+      data-full="assets/infografias/covid-19/reportes-canal-vocero.png"
+      data-titulo="Reportes por canal y vocero"
+      data-meta="2021 · Runrun.es"
+      data-proyecto="COVID-19 en Venezuela: la pandemia de la opacidad"
+      data-link="https://alianza.shorthandstories.com/Covid-19-en-Venezuela/index.html"
+      data-texto="Qué canales y voceros del gobierno comunicaron las cifras de COVID-19 entre el 13 de marzo de 2020 y el 13 de marzo de 2021.">
+      <img src="assets/infografias/covid-19/reportes-canal-vocero.png" alt="Infografía: Reportes por canal y vocero." loading="lazy" decoding="async">
+      <span>Reportes por canal y vocero</span>
+    </button>
+    <button type="button" class="info-thumb"
+      data-full="assets/infografias/covid-19/total-acumulado.png"
+      data-titulo="Total acumulado de casos"
+      data-meta="2021 · Runrun.es"
+      data-proyecto="COVID-19 en Venezuela: la pandemia de la opacidad"
+      data-link="https://alianza.shorthandstories.com/Covid-19-en-Venezuela/index.html"
+      data-texto="Cada punto de la espiral ayuda a comparar fallecidos, casos activos y recuperados dentro del total acumulado.">
+      <img src="assets/infografias/covid-19/total-acumulado.png" alt="Infografía: Total acumulado de casos." loading="lazy" decoding="async">
+      <span>Total acumulado de casos</span>
+    </button>
+    <button type="button" class="info-thumb"
+      data-embed="https://flo.uri.sh/visualisation/5574854/embed?auto=1"
+      data-titulo="Mapa COVID-19 Venezuela"
+      data-meta="2021 · Runrun.es"
+      data-proyecto="COVID-19 en Venezuela: la pandemia de la opacidad"
+      data-link="https://alianza.shorthandstories.com/Covid-19-en-Venezuela/index.html"
+      data-texto="Visualización interactiva sobre la COVID-19 en Venezuela.">
+      <b class="info-embed-tile mono">Mapa interactivo</b>
+      <span>Mapa COVID-19 Venezuela</span>
+    </button>
   </div>
 </dialog>
 
 <!-- FICHA DE INFOGRAFÍA: pieza a la izquierda, proyecto y enlace a la derecha -->
 <dialog class="info-viewer" id="info-viewer" aria-labelledby="iv-titulo">
   <button type="button" class="viewer-close iv-close" aria-label="Cerrar"><img src="assets/cerrar.svg" alt=""></button>
-  <div class="iv-figure"><img id="iv-img" alt="" title="Clic para acercar o alejar"></div>
+  <div class="iv-figure"><img id="iv-img" alt="" title="Clic para acercar o alejar"><iframe id="iv-embed" title="" allowfullscreen hidden></iframe></div>
   <aside class="iv-info">
     <p class="meta mono" id="iv-meta"></p>
     <h3 id="iv-titulo"></h3>
