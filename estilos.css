@@ -721,32 +721,17 @@ body:has(.photo-viewer[open]){overflow:hidden}
 .photo-thumb.is-unavailable img{display:none}
 .photo-thumb.is-unavailable .photo-fallback{display:flex}
 
-/* ===== Infografía: proyectos, piezas y ficha ===== */
+/* ===== Infografías: acordeones por proyecto ===== */
 #modal-info .modal-head img{object-position:center 62%}
-.info-grid{display:flex;flex-direction:column;gap:22px;padding:24px}
-.info-project{position:relative;display:flex;flex-direction:column;gap:20px;padding:24px;background:linear-gradient(145deg,#191919 0%,#111 72%);border:1px solid #ffffff20;border-radius:10px;box-shadow:0 12px 30px #00000024}
-.info-project+.info-project{padding-top:24px;border-top:1px solid #ffffff20}
-.info-project-head{padding-bottom:16px;border-bottom:1px solid #ffffff18}
-.info-project-kicker{display:flex;align-items:center;gap:9px}
-.info-project-kicker::after{content:"";display:block;width:28px;height:1px;background:var(--red-soft);opacity:.75}
-.info-project-gallery{gap:14px}
-.info-thumb{padding:10px;background:#0b0b0b;border:1px solid #ffffff17;border-radius:7px;transition:transform .25s var(--ease-flow),border-color .25s var(--ease-flow),background .25s var(--ease-flow)}
+.info-grid{display:flex;flex-direction:column;gap:20px;padding:4px 24px 32px}
+.info-project-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start;margin-top:18px}
+.info-item:first-child .info-project-gallery{grid-template-columns:minmax(0,280px)}
+.info-project-credit{margin-top:12px;font-size:11px;line-height:1.5;color:#a1a1aa}
+.info-thumb{display:flex;flex-direction:column;gap:10px;min-width:0;padding:0;text-align:left;font-size:12px;font-weight:600;background:#0b0b0b;border:1px solid #ffffff17;border-radius:7px;transition:transform .25s var(--ease-flow),border-color .25s var(--ease-flow),background .25s var(--ease-flow)}
 .info-thumb:hover{transform:translateY(-3px);border-color:#ffffff55;background:#151515}
-.info-thumb img,.info-embed-tile{border-radius:4px;border-color:#ffffff1c}
 .info-thumb>span{padding:0 2px 2px;line-height:1.45;color:#e5e5e7}
-.info-thumb:hover img{transform:none;border-color:#ffffff55}
-.info-project:first-child .info-project-gallery{grid-template-columns:minmax(0,280px)}
-.info-project{display:flex;flex-direction:column;gap:16px}
-.info-project+.info-project{padding-top:26px;border-top:1px solid #ffffff24}
-.info-project-head{display:flex;flex-direction:column;align-items:flex-start;gap:7px}
-.info-project-kicker{font-size:9px;font-weight:700;letter-spacing:.16em;color:var(--red-soft)}
-.info-project-head h3{max-width:700px;font-size:20px;line-height:1.2;font-weight:800;letter-spacing:-.35px}
-.info-project-credit{font-size:11px;line-height:1.5;color:#a1a1aa}
-.info-project-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
-.info-project:first-child .info-project-gallery{grid-template-columns:minmax(0,280px)}
-.info-thumb{display:flex;flex-direction:column;gap:10px;min-width:0;padding:0;text-align:left;font-size:12px;font-weight:600}
 .info-thumb img,.info-embed-tile{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#111;border:1px solid #ffffff30;border-radius:4px;transition:border-color .25s var(--ease-flow),transform .3s var(--ease-flow)}
-.info-thumb:hover img{border-color:#fff;transform:translateY(-3px)}
+.info-thumb:hover img{border-color:#fff;transform:translateY(-2px)}
 .info-embed-tile{display:grid;place-items:center;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--red-soft)}
 .info-thumb:hover .info-embed-tile{border-color:#fff}
 .info-viewer{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#050505;color:#fff;overflow:hidden;opacity:0;transition:opacity .26s var(--ease-flow)}
@@ -773,13 +758,10 @@ body:has(.info-viewer[open]){overflow:hidden}
 .iv-figure.is-zoomed.is-wide{display:block}
 .iv-figure.is-zoomed.is-wide img{width:180%}
 @media (max-width:760px){
-  .info-grid{gap:16px;padding:16px 12px}
-  .info-project{gap:15px;padding:16px;border-radius:8px}
-  .info-project-head{padding-bottom:13px}
-  .info-project-head h3{font-size:18px}
-  .info-project-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  .info-thumb{padding:7px;font-size:11px}
-  .info-project:first-child .info-project-gallery{grid-template-columns:minmax(0,1fr);max-width:260px}
+  .info-grid{gap:16px;padding:4px 12px 24px}
+  .info-project-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+  .info-item:first-child .info-project-gallery{grid-template-columns:minmax(0,1fr);max-width:260px}
+  .info-thumb{font-size:11px}
   .info-viewer[open]{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
   .iv-info{order:-1;justify-content:flex-start;gap:8px;max-height:42vh;padding:22px 20px 16px;border-left:0;border-bottom:1px solid #ffffff24}
   .iv-info .meta{padding-right:56px}
