@@ -83,6 +83,36 @@ track.addEventListener('click', e => { if (dragged) { e.preventDefault(); dragge
 track.addEventListener('dragstart', e => e.preventDefault());
 show(0);
 
+// Mostrar inicialmente ocho fotografías por galería y permitir desplegar el resto.
+document.querySelectorAll('#modal-audio .photo-gallery').forEach(gallery => {
+  const photos = [...gallery.querySelectorAll('.photo-thumb')];
+  if (photos.length <= 8) return;
+
+  const moreButton = document.createElement('button');
+  moreButton.type = 'button';
+  moreButton.className = 'gallery-more mono';
+  moreButton.textContent = 'Ver más';
+  moreButton.setAttribute('aria-expanded', 'false');
+
+  photos.slice(8).forEach(photo => { photo.hidden = true; });
+  gallery.insertAdjacentElement('afterend', moreButton);
+
+  moreButton.addEventListener('click', () => {
+    const expanded = moreButton.getAttribute('aria-expanded') === 'true';
+    photos.slice(8).forEach(photo => { photo.hidden = expanded; });
+    moreButton.setAttribute('aria-expanded', String(!expanded));
+    moreButton.textContent = expanded ? 'Ver más' : 'Ver menos';
+  });
+});
+
+// Abrir los especiales desde la cabecera de Audiovisuales.
+document.querySelector('.audio-specials').addEventListener('click', () => {
+  const audioDialog = document.getElementById('modal-audio');
+  const webDialog = document.getElementById('modal-web');
+  closeDialogSmooth(audioDialog);
+  window.setTimeout(() => openDialogSmooth(webDialog), 260);
+});
+
 // Experiencia laboral
 const logos = document.querySelector('.logos');
 const jobButtons = [...logos.querySelectorAll('button')];
