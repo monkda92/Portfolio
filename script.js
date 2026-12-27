@@ -432,7 +432,7 @@ function trackPortfolioEvent(eventName, parameters = {}) {
 }
 
 document.addEventListener('click', event => {
-  const target = event.target.closest('a, button');
+  const target = event.target.closest('a, button, .card');
   if (!target) return;
 
   const categoryCard = target.closest('.card');
