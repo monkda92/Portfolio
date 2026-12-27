@@ -52,7 +52,9 @@ jobs:
 
               output = source.with_name(source.stem + "-mobile.webp")
               with Image.open(source) as original:
-                  image = ImageOps.exif_transpose(original).convert("RGB")
+                  image = ImageOps.exif_transpose(original)
+                  # Conservar la transparencia: sin ella, el retrato recortado sale sobre un fondo negro.
+                  image = image.convert("RGBA" if image.has_transparency_data else "RGB")
                   image.thumbnail((1280, 1800), Image.Resampling.LANCZOS)
                   image.save(output, "WEBP", quality=80, method=6)
                   print(f"{source}: {original.size} -> {image.size}; {output.stat().st_size:,} bytes")
