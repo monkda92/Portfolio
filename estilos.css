@@ -751,9 +751,18 @@ body:has(.info-viewer[open]){overflow:hidden}
 /* El atributo hidden debe prevalecer sobre el display del iframe */
 .iv-figure iframe[hidden]{display:none!important}
 .iv-figure iframe{display:block;flex:1 1 auto;width:100%;height:100%;min-width:0;min-height:0;max-height:100%;border:0;background:#fff;border-radius:4px}
-.info-viewer.is-embed{min-width:0;min-height:0}
-.info-viewer.is-embed .iv-figure{display:flex;align-items:stretch;justify-content:stretch;min-width:0;min-height:0;overflow:hidden;box-sizing:border-box}
-.info-viewer.is-embed .iv-info{justify-content:center;min-width:0}
+/* El visor interactivo reparte el alto disponible entre panel y mapa */
+.info-viewer.is-embed[open]{grid-template-rows:minmax(0,1fr);min-width:0;min-height:0}
+.info-viewer.is-embed .iv-figure{
+  display:flex;align-items:stretch;justify-content:stretch;
+  width:100%;height:100%;min-width:0;min-height:0;
+  padding:16px;overflow:hidden;box-sizing:border-box
+}
+.info-viewer.is-embed .iv-figure iframe{
+  display:block;flex:1 1 0;width:100%;height:auto;min-width:0;min-height:0;
+  max-width:100%;max-height:100%;box-sizing:border-box
+}
+.info-viewer.is-embed .iv-info{justify-content:center;min-width:0;min-height:0;box-sizing:border-box}
 .info-viewer.is-embed .iv-hint{display:none}
 .iv-figure.is-zoomed.is-wide{display:block}
 .iv-figure.is-zoomed.is-wide img{width:180%}
@@ -775,7 +784,7 @@ body:has(.info-viewer[open]){overflow:hidden}
   .iv-figure.is-zoomed img{width:170%;margin:0}
   .iv-figure.is-zoomed.is-wide img{width:260%}
   .info-viewer.is-embed[open]{grid-template-rows:minmax(0,auto) minmax(0,1fr);min-height:0}
-  .info-viewer.is-embed .iv-info{max-height:34svh}
-  .info-viewer.is-embed .iv-figure{height:100%;min-height:0;padding:10px}
-  .info-viewer.is-embed .iv-figure iframe{width:100%;height:100%;min-height:0;max-height:100%}
+  .info-viewer.is-embed .iv-info{max-height:34svh;min-height:0;overflow:auto;box-sizing:border-box}
+  .info-viewer.is-embed .iv-figure{width:100%;height:100%;min-width:0;min-height:0;padding:8px;box-sizing:border-box}
+  .info-viewer.is-embed .iv-figure iframe{flex:1 1 0;width:100%;height:auto;min-width:0;min-height:0;max-height:100%;box-sizing:border-box}
 }
