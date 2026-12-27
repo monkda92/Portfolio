@@ -486,7 +486,8 @@ details[open] summary img{transform:rotate(180deg)}
   .nav a{padding:15px 0;font-size:12px}
   .menu{width:40px;height:40px}
 
-  .hero{min-height:500px}
+  /* Alto ajustado al retrato para no dejar aire encima de la cara */
+  .hero{min-height:500px;height:calc(128.2vw + 74px);max-height:100svh}
   .hero>*{--w:min(96cqw,560px,62cqh);--r:min(135cqw,(100cqh - 68px) * 1.053)}
 
   .skills{padding:18px 14px;min-height:0}
