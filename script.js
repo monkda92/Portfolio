@@ -232,12 +232,16 @@ function renderInfoThumb(thumb) {
     img.removeAttribute('src');
     video.src = videoSrc;
     video.load();
-    const playRequest = video.play();
-    if (playRequest && typeof playRequest.catch === 'function') {
-      playRequest.catch(() => {
-        // Algunos navegadores pueden bloquear autoplay; los controles quedan disponibles.
-      });
-    }
+    // Esperar a que el visor esté abierto y el video sea visible antes de iniciar.
+    requestAnimationFrame(() => {
+      if (!infoViewer.open || video.hidden || video.currentSrc === '') return;
+      const playRequest = video.play();
+      if (playRequest && typeof playRequest.catch === 'function') {
+        playRequest.catch(() => {
+          // El usuario puede iniciar la reproducción desde los controles nativos.
+        });
+      }
+    });
   } else {
     frame.removeAttribute('src');
     video.removeAttribute('src');
