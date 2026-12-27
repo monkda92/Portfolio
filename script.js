@@ -250,8 +250,16 @@ document.querySelectorAll('.info-thumb').forEach(thumb => {
   });
 });
 
-ivPrev.addEventListener('click', () => showInfoThumb(activeInfoIndex - 1));
-ivNext.addEventListener('click', () => showInfoThumb(activeInfoIndex + 1));
+ivPrev.addEventListener('click', e => {
+  e.preventDefault();
+  e.stopPropagation();
+  showInfoThumb(activeInfoIndex - 1);
+});
+ivNext.addEventListener('click', e => {
+  e.preventDefault();
+  e.stopPropagation();
+  showInfoThumb(activeInfoIndex + 1);
+});
 
 document.getElementById('iv-img').addEventListener('click', () => {
   ivFigure.classList.toggle('is-zoomed');
