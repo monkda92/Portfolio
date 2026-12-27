@@ -232,8 +232,7 @@ function renderInfoThumb(thumb) {
     img.removeAttribute('src');
     video.src = videoSrc;
     video.load();
-    // Esperar a que el visor esté abierto y el video sea visible antes de iniciar.
-    requestAnimationFrame(() => {
+    const startVideo = () => {
       if (!infoViewer.open || video.hidden || video.currentSrc === '') return;
       const playRequest = video.play();
       if (playRequest && typeof playRequest.catch === 'function') {
@@ -241,7 +240,10 @@ function renderInfoThumb(thumb) {
           // El usuario puede iniciar la reproducción desde los controles nativos.
         });
       }
-    });
+    };
+    // El visor ya debe estar visible antes de cargar y reproducir el video.
+    requestAnimationFrame(startVideo);
+    video.addEventListener('canplay', startVideo, { once: true });
   } else {
     frame.removeAttribute('src');
     video.removeAttribute('src');
@@ -272,8 +274,8 @@ document.querySelectorAll('.info-thumb').forEach(thumb => {
   thumb.addEventListener('click', () => {
     const gallery = thumb.closest('.info-project-gallery');
     activeInfoGallery = [...gallery.querySelectorAll('.info-thumb')];
-    showInfoThumb(activeInfoGallery.indexOf(thumb));
     openDialogSmooth(infoViewer);
+    showInfoThumb(activeInfoGallery.indexOf(thumb));
   });
 });
 
