@@ -41,7 +41,7 @@ ul{list-style:none}
 .h-fondo,.h-textura{left:0;top:0;width:100%;height:100%;max-width:none;object-fit:cover}
 .h-textura{mix-blend-mode:plus-lighter;opacity:.48;pointer-events:none}
 .h-retrato{bottom:0;left:calc(var(--x) + 530 * var(--u));width:calc(835 * var(--u));height:calc(793 * var(--u));overflow:hidden}
-.h-retrato img{width:100%;height:100%;object-fit:cover;object-position:center center}
+.h-retrato img{width:100%;height:100%;object-fit:cover;object-position:35% top}
 .h-firma{left:calc(var(--x) - 28 * var(--u));bottom:calc(315 * var(--u));width:calc(662 * var(--u));height:calc(353 * var(--u));object-fit:contain}
 .h-resume{left:calc(var(--x) + 284 * var(--u));bottom:calc(326 * var(--u));width:calc(307 * var(--u));height:calc(95 * var(--u));object-fit:contain}
 
