@@ -1,0 +1,120 @@
+name: Optimize portfolio images
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  optimize:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install image processor
+        run: python -m pip install --upgrade Pillow
+
+      - name: Compress large JPG and PNG assets
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          import os
+
+          root = Path("assets")
+          total_before = 0
+          total_after = 0
+          changed = 0
+          skipped = 0
+
+          detail_terms = ("infograf", "info-", "mapa", "cronolog", "organigrama", "timeline")
+
+          for path in root.rglob("*"):
+              if not path.is_file() or path.suffix.lower() not in {".jpg", ".jpeg", ".png"}:
+                  continue
+
+              before = path.stat().st_size
+              threshold = 150 * 1024
+              if before < threshold:
+                  continue
+
+              total_before += before
+              temp = path.with_name(path.name + ".optimized")
+
+              try:
+                  with Image.open(path) as image:
+                      image.load()
+                      icc = image.info.get("icc_profile")
+                      exif = image.info.get("exif")
+
+                      if path.suffix.lower() in {".jpg", ".jpeg"}:
+                          is_detail = any(term in path.name.lower() for term in detail_terms)
+                          image.save(
+                              temp,
+                              format="JPEG",
+                              quality=91 if is_detail else 86,
+                              optimize=True,
+                              progressive=True,
+                              subsampling=0 if is_detail else 2,
+                              icc_profile=icc,
+                              exif=exif,
+                          )
+                      else:
+                          image.save(
+                              temp,
+                              format="PNG",
+                              optimize=True,
+                              compress_level=9,
+                              icc_profile=icc,
+                          )
+
+                  after = temp.stat().st_size
+                  if after < before:
+                      os.replace(temp, path)
+                      total_after += after
+                      changed += 1
+                      print(f"Optimized: {path} ({before:,} -> {after:,} bytes)")
+                  else:
+                      temp.unlink(missing_ok=True)
+                      total_after += before
+                      skipped += 1
+
+              except Exception as error:
+                  temp.unlink(missing_ok=True)
+                  total_after += before
+                  skipped += 1
+                  print(f"Skipped {path}: {error}")
+
+          saved = total_before - total_after
+          percent = (saved / total_before * 100) if total_before else 0
+          print("\nImage optimization summary")
+          print(f"Files improved: {changed}")
+          print(f"Files unchanged/skipped: {skipped}")
+          print(f"Before: {total_before:,} bytes")
+          print(f"After:  {total_after:,} bytes")
+          print(f"Saved:  {saved:,} bytes ({percent:.1f}%)")
+          PY
+
+      - name: Commit optimized images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet; then
+            echo "No image changes to commit."
+            exit 0
+          fi
+          git add assets
+          git commit -m "Optimize portfolio image assets"
+          git push
