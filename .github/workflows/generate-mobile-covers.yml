@@ -1,0 +1,72 @@
+name: Generate mobile cover images
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - '.github/workflows/generate-mobile-covers.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Pillow
+        run: python -m pip install --upgrade Pillow
+
+      - name: Generate responsive WebP covers
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image, ImageOps
+
+          root = Path("assets")
+          files = [
+              "fondo-portada.jpg",
+              "retrato.webp",
+              "textura-plastico.jpg",
+              "Capa 4.jpg",
+              "SaveClip.App_624698001_18040536410724518_6375208158274050515_n.jpg",
+              "audiovisuales/Cucuta/4.jpg",
+              "Gemini_Generated_Image_cxq2w6cxq2w6cxq2.jfif",
+              "info-mapa-razeti-ajustada_mesa-de-trabajo-1-copia-4096x6886.jpeg",
+          ]
+
+          for relative in files:
+              source = root / relative
+              if not source.exists():
+                  raise FileNotFoundError(f"Missing cover source: {source}")
+
+              output = source.with_name(source.stem + "-mobile.webp")
+              with Image.open(source) as original:
+                  image = ImageOps.exif_transpose(original).convert("RGB")
+                  image.thumbnail((1280, 1800), Image.Resampling.LANCZOS)
+                  image.save(output, "WEBP", quality=80, method=6)
+                  print(f"{source}: {original.size} -> {image.size}; {output.stat().st_size:,} bytes")
+          PY
+
+      - name: Commit mobile variants
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet; then
+            echo "Mobile cover images are already up to date."
+            exit 0
+          fi
+          git add assets
+          git commit -m "Add responsive mobile cover images"
+          git pull --rebase origin main
+          git push
