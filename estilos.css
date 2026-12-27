@@ -456,7 +456,7 @@ details[open] summary img{transform:rotate(180deg)}
   .card:not([data-open])::before{top:18px;right:18px}
   .card:not([data-open]) .c-bottom::after{right:clamp(20px,3vw,28px);bottom:clamp(20px,3vw,28px)}
   .c-title{font-size:clamp(23px,2.8vw,28px);line-height:1.12;letter-spacing:-.5px}
-  .c-audio .bg{object-position:center 28%}
+  .c-audio .bg img{object-position:center 28%}
   .logos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-width:520px}
   .logos button{width:100%;max-width:103px}
 }
@@ -519,7 +519,7 @@ details[open] summary img{transform:rotate(180deg)}
   .num{font-size:9px}
   .c-bottom{font-size:9px}
   .c-bottom img{width:18px;height:18px}
-  .c-audio .bg{object-position:center 28%}
+  .c-audio .bg img{object-position:center 28%}
 
   .jobs{padding:34px 0}
   .jobs-in{gap:18px}
