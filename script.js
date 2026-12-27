@@ -206,19 +206,33 @@ let activeInfoGallery = [];
 let activeInfoIndex = 0;
 
 function renderInfoThumb(thumb) {
-  const { full, titulo, meta, proyecto, texto, link, embed } = thumb.dataset;
+  const { full, titulo, meta, proyecto, texto, link, embed, video: videoSrc } = thumb.dataset;
   const img = document.getElementById('iv-img');
   const frame = document.getElementById('iv-embed');
+  const video = document.getElementById('iv-video');
+  const isVideo = Boolean(videoSrc);
   infoViewer.classList.toggle('is-embed', Boolean(embed));
-  img.hidden = Boolean(embed);
+  infoViewer.classList.toggle('is-video', isVideo);
+  video.pause();
+  video.removeAttribute('src');
+  video.load();
+  img.hidden = Boolean(embed) || isVideo;
   frame.hidden = !embed;
+  video.hidden = !isVideo;
   ivFigure.classList.remove('is-wide', 'is-zoomed');
   if (embed) {
     img.removeAttribute('src');
     frame.title = titulo;
     frame.src = embed;
+  } else if (isVideo) {
+    frame.removeAttribute('src');
+    img.removeAttribute('src');
+    video.src = videoSrc;
+    video.load();
   } else {
     frame.removeAttribute('src');
+    video.removeAttribute('src');
+    video.load();
     img.onload = () => ivFigure.classList.toggle('is-wide', img.naturalWidth > img.naturalHeight);
     img.src = full;
     img.alt = thumb.querySelector('img').alt;
@@ -266,9 +280,13 @@ document.getElementById('iv-img').addEventListener('click', () => {
   // Al acercar, arrancar centrado en horizontal y desde arriba.
   ivFigure.scrollTo((ivFigure.scrollWidth - ivFigure.clientWidth) / 2, 0);
 });
-infoViewer.querySelector('.iv-close').addEventListener('click', () => closeDialogSmooth(infoViewer));
+infoViewer.querySelector('.iv-close').addEventListener('click', () => {
+  document.getElementById('iv-video').pause();
+  closeDialogSmooth(infoViewer);
+});
 infoViewer.addEventListener('cancel', e => {
   e.preventDefault();
+  document.getElementById('iv-video').pause();
   closeDialogSmooth(infoViewer);
 });
 document.addEventListener('keydown', e => {
