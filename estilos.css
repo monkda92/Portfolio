@@ -739,9 +739,20 @@ body:has(.photo-viewer[open]){overflow:hidden}
 .iv-label{margin-top:10px}
 .iv-proyecto{font-weight:700;color:#fff}
 .iv-close{color:#fff}
+.iv-hint{display:none;font-size:11px;color:#9b9ba2}
 body:has(.info-viewer[open]){overflow:hidden}
 @media (max-width:760px){
   .info-grid{grid-template-columns:repeat(2,minmax(0,1fr));padding:16px}
-  .info-viewer[open]{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,62%) minmax(0,38%)}
-  .iv-info{justify-content:flex-start;padding:20px;border-left:0;border-top:1px solid #ffffff24}
+  .info-viewer[open]{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
+  .iv-info{order:-1;justify-content:flex-start;gap:8px;max-height:52vh;padding:22px 20px 16px;border-left:0;border-bottom:1px solid #ffffff24}
+  .iv-info .meta{padding-right:56px}
+  .iv-info h3{font-size:22px;line-height:26px;padding-right:56px}
+  .iv-label{margin-top:4px}
+  .iv-figure{position:relative;padding:14px}
+  .iv-hint{display:block}
+  /* Infografía en grande: ocupa toda la pantalla y se recorre con el dedo */
+  .info-viewer[open]:has(.iv-figure.is-zoomed){grid-template-rows:minmax(0,1fr)}
+  .info-viewer:has(.iv-figure.is-zoomed) .iv-info{display:none}
+  .iv-figure.is-zoomed{display:block;padding:0}
+  .iv-figure.is-zoomed img{width:170%;margin:0}
 }

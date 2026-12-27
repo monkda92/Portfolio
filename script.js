@@ -215,7 +215,11 @@ document.querySelectorAll('.info-thumb').forEach(thumb => {
     openDialogSmooth(infoViewer);
   });
 });
-document.getElementById('iv-img').addEventListener('click', () => ivFigure.classList.toggle('is-zoomed'));
+document.getElementById('iv-img').addEventListener('click', () => {
+  ivFigure.classList.toggle('is-zoomed');
+  // Al acercar, arrancar centrado en horizontal y desde arriba
+  ivFigure.scrollTo((ivFigure.scrollWidth - ivFigure.clientWidth) / 2, 0);
+});
 infoViewer.querySelector('.iv-close').addEventListener('click', () => closeDialogSmooth(infoViewer));
 infoViewer.addEventListener('cancel', e => {
   e.preventDefault();
