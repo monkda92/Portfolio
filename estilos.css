@@ -61,8 +61,8 @@ ul{list-style:none}
 .skills-label,.skills-tags{font-size:10px;font-weight:600;color:#a1a1aa}
 .skills-tags i{color:#52525b;font-style:normal;margin-inline:6px}
 .tools{display:flex;align-items:center;justify-content:center;gap:15px;flex-wrap:wrap;padding-inline:24px;border-inline:1px solid var(--line)}
-.tools li{transition:transform .28s var(--ease-flow)}
-.tools li:hover{transform:translateY(-2px)}
+.tools li.chip{transition:transform .28s var(--ease-flow)}
+.tools li.chip:hover{transform:translateY(-2px)}
 .tools li>img{height:27px;width:auto}
 .tools .chip{width:42px;height:42px;display:grid;place-items:center;border-radius:7px;background:#101010;border:1px solid color-mix(in srgb,var(--c) 35%,transparent);color:var(--c);font-weight:700;font-size:13.6px;transition:transform .28s var(--ease-flow),border-color .28s var(--ease-flow),background-color .28s var(--ease-flow),box-shadow .28s var(--ease-flow)}
 .tools .chip:hover{border-color:color-mix(in srgb,var(--c) 75%,transparent);background:#17171b;box-shadow:0 6px 16px color-mix(in srgb,var(--c) 18%,transparent)}
