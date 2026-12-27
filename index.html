@@ -1,11 +1,19 @@
 <!doctype html>
 <html lang="es">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PF5GSGM7"></script>
+<!-- Consent Mode v2: estado predeterminado antes de cargar Google Tag Manager -->
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  function gtag(){window.dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -298,6 +306,7 @@
     </div>
     <div class="f-bottom">
       <p>© 2026 Abrahan Moncada. Todos los derechos reservados.</p>
+      <button class="cookie-settings mono" type="button" data-cookie-settings>preferencias de cookies</button>
       <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
     </div>
   </div>
@@ -1018,6 +1027,19 @@
   <button type="button" class="viewer-nav viewer-next" aria-label="Fotografía siguiente"><span aria-hidden="true">›</span></button>
   <div class="viewer-count mono" id="viewer-count" aria-live="polite"></div>
 </dialog>
+
+
+<!-- Preferencias de privacidad y cookies -->
+<section class="cookie-consent" id="cookie-consent" role="region" aria-label="Preferencias de cookies" aria-describedby="cookie-consent-copy" hidden>
+  <div class="cookie-consent-copy">
+    <p class="cookie-consent-title mono">PRIVACIDAD Y COOKIES</p>
+    <p id="cookie-consent-copy">Este portafolio utiliza medición analítica para conocer cómo se utiliza el sitio y mejorar su contenido. Puedes aceptar o rechazar estas mediciones. Las cookies y tecnologías no esenciales permanecerán desactivadas si no das tu consentimiento.</p>
+  </div>
+  <div class="cookie-consent-actions">
+    <button class="cookie-btn cookie-btn-secondary mono" type="button" data-consent-reject>Rechazar</button>
+    <button class="cookie-btn cookie-btn-primary mono" type="button" data-consent-accept>Aceptar analíticas</button>
+  </div>
+</section>
 
 <script src="script.js"></script>
 </body>
