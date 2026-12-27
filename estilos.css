@@ -724,7 +724,7 @@ body:has(.photo-viewer[open]){overflow:hidden}
 /* ===== Infografías: acordeones por proyecto ===== */
 #modal-info .modal-head img{object-position:center 62%}
 .info-grid{display:flex;flex-direction:column;gap:20px;padding:4px 24px 32px}
-.info-project-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start;margin-top:18px}
+.info-project-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start;margin-top:30px}
 .info-item:first-child .info-project-gallery{grid-template-columns:minmax(0,280px)}
 .info-project-credit{margin-top:12px;font-size:11px;line-height:1.5;color:#a1a1aa}
 .info-thumb{display:flex;flex-direction:column;gap:10px;min-width:0;padding:0;text-align:left;font-size:12px;font-weight:600;background:#0b0b0b;border:1px solid #ffffff17;border-radius:7px;transition:transform .25s var(--ease-flow),border-color .25s var(--ease-flow),background .25s var(--ease-flow)}
