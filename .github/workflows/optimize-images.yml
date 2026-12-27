@@ -61,16 +61,18 @@ jobs:
 
                       if path.suffix.lower() in {".jpg", ".jpeg"}:
                           is_detail = any(term in path.name.lower() for term in detail_terms)
-                          image.save(
-                              temp,
-                              format="JPEG",
-                              quality=91 if is_detail else 86,
-                              optimize=True,
-                              progressive=True,
-                              subsampling=0 if is_detail else 2,
-                              icc_profile=icc,
-                              exif=exif,
-                          )
+                          save_options = {
+                              "format": "JPEG",
+                              "quality": 91 if is_detail else 86,
+                              "optimize": True,
+                              "progressive": True,
+                              "subsampling": 0 if is_detail else 2,
+                          }
+                          if icc is not None:
+                              save_options["icc_profile"] = icc
+                          if exif is not None:
+                              save_options["exif"] = exif
+                          image.save(temp, **save_options)
                       else:
                           image.save(
                               temp,
@@ -117,6 +119,7 @@ jobs:
           fi
           git add assets
           git commit -m "Optimize portfolio image assets"
+          git pull --rebase origin main
           git push
 
 # Start optimization on the next push.
