@@ -38,7 +38,8 @@ ul{list-style:none}
 .hero{position:relative;width:100%;height:100vh;height:100svh;min-height:340px;overflow:hidden;isolation:isolate;container-type:size}
 /* --u = 1px del lienzo de Figma (1440 x 867), limitado por el ancho o por el alto libre bajo el encabezado */
 .hero>*{position:absolute;--u:min(100cqw / 1440, (100cqh - 80px) / 793);--x:calc((100cqw - 1440 * var(--u)) / 2)}
-.h-fondo,.h-textura{left:0;top:0;width:100%;height:100%;max-width:none;object-fit:cover}
+.h-fondo,.h-textura{left:0;top:0;width:100%;height:100%;max-width:none;display:block}
+.h-fondo img,.h-textura img{width:100%;height:100%;object-fit:cover}
 .h-textura{mix-blend-mode:plus-lighter;opacity:.48;pointer-events:none}
 .h-retrato{bottom:0;left:calc(var(--x) + 530 * var(--u));width:calc(835 * var(--u));height:calc(793 * var(--u));overflow:hidden}
 .h-retrato img{width:100%;height:100%;object-fit:cover;object-position:35% top}
@@ -166,32 +167,33 @@ ul{list-style:none}
 .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:275px;gap:20px}
 .card{position:relative;isolation:isolate;overflow:hidden;border:1px solid #fff;border-radius:6px;padding:31px;display:flex;flex-direction:column;justify-content:space-between;text-align:left;transition:opacity .32s var(--ease-flow),transform .38s var(--ease-flow),border-color .32s var(--ease-flow),box-shadow .38s var(--ease-flow)}
 .card[data-open]:active{transform:scale(.99)}
-.card .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .55s var(--ease-flow),filter .4s var(--ease-flow)}
+.card .bg{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:-2}
+.card .bg img{width:100%;height:100%;object-fit:cover;transition:transform .55s var(--ease-flow),filter .4s var(--ease-flow)}
 .card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0000 40%,#000000b3);transition:opacity .35s var(--ease-flow)}
 
 /* 01 / Especiales Web — Capa 4.jpg */
 .c-web{grid-column:1/span 6}
-.c-web .bg{object-position:78% 22%;filter:contrast(1.04) brightness(.94)}
+.c-web .bg img{object-position:78% 22%;filter:contrast(1.04) brightness(.94)}
 .c-web::after{background:linear-gradient(90deg,#08080af2 22%,#08080aa6 48%,#08080a26 78%,#08080a59),linear-gradient(#0000004d,#0000 42%,#00000099)}
 
 /* 02 / Diseño Gráfico — Campaña Tocame */
 .c-diseno{grid-column:7/span 3}
-.c-diseno .bg{object-position:center 22%;filter:brightness(.92) contrast(1.05)}
+.c-diseno .bg img{object-position:center 22%;filter:brightness(.92) contrast(1.05)}
 .c-diseno::after{background:linear-gradient(180deg,#000000bf 0%,#00000033 44%,#000000d9 100%)}
 
 /* 05 / Audiovisuales — Evento Tocame */
 .c-audio{grid-column:10/span 3;grid-row:1/span 2}
-.c-audio .bg{object-position:center center;filter:brightness(.95) contrast(1.05)}
+.c-audio .bg img{object-position:center center;filter:brightness(.95) contrast(1.05)}
 .c-audio::after{background:linear-gradient(#00000066,#000000b8),linear-gradient(170deg,#7423168c,#44130b99 48%,#110908cc)}
 
 /* 03 / UX/UI — Mockup PagaYa Caroní */
 .c-ux{grid-column:1/span 4}
-.c-ux .bg{object-position:66% 36%;filter:brightness(.9) contrast(1.05)}
+.c-ux .bg img{object-position:66% 36%;filter:brightness(.9) contrast(1.05)}
 .c-ux::after{background:linear-gradient(90deg,#000000a6 0%,#0000002e 65%,#0000004d 100%),linear-gradient(180deg,#00000099 0%,#0000 46%,#000000b3 100%)}
 
 /* 04 / Infografía — Mapa ARI Hospital Luis Razetti */
 .c-info{grid-column:5/span 5}
-.c-info .bg{object-position:center 63%;filter:brightness(.88) contrast(1.08)}
+.c-info .bg img{object-position:center 63%;filter:brightness(.88) contrast(1.08)}
 .c-info::after{background:linear-gradient(90deg,#06111ad9 0%,#06111a59 55%,#06111a80 100%),linear-gradient(180deg,#050b10cc 0%,#050b1026 48%,#050b10d9 100%)}
 
 .c-top{display:flex;flex-direction:column;gap:8px}
@@ -244,19 +246,19 @@ ul{list-style:none}
 }
 @media (hover:hover){
   /* Al pasar el ratón: las demás tarjetas oscurecen la foto, pero el texto sigue legible */
-  .card .bg{transition:transform .55s var(--ease-flow),filter .4s var(--ease-flow),opacity .32s var(--ease-flow)}
+  .card .bg img{transition:transform .55s var(--ease-flow),filter .4s var(--ease-flow),opacity .32s var(--ease-flow)}
   .card .c-top{transition:opacity .32s var(--ease-flow)}
   .card .c-bottom{transition:color .28s var(--ease-flow),opacity .32s var(--ease-flow)}
   .grid:has(.card:hover) .card:not(:hover){border-color:#ffffff66}
-  .grid:has(.card:hover) .card:not(:hover) .bg{opacity:.38}
+  .grid:has(.card:hover) .card:not(:hover) .bg img{opacity:.38}
   .grid:has(.card:hover) .card:not(:hover) :is(.c-top,.c-bottom){opacity:.82}
   .card[data-open]:hover{transform:translateY(-3px);box-shadow:0 16px 36px #00000080}
-  .card[data-open]:hover .bg{transform:scale(1.06)}
+  .card[data-open]:hover .bg img{transform:scale(1.06)}
   .card[data-open]:hover .c-bottom{color:#fff}
   .card[data-open]:hover .c-bottom img{transform:translate(3px,-3px)}
 
   .card:not([data-open]):hover{border-color:#ffffff70;box-shadow:0 12px 28px #00000066}
-  .card:not([data-open]):hover .bg{transform:scale(1.03);filter:brightness(.74)}
+  .card:not([data-open]):hover .bg img{transform:scale(1.03);filter:brightness(.74)}
   .card:not([data-open]):hover::before{opacity:1;transform:translateY(0);border-color:color-mix(in srgb,var(--red) 65%,transparent)}
   .card:not([data-open]):hover .c-bottom img{opacity:0;transform:translateX(4px)}
   .card:not([data-open]):hover .c-bottom::after{opacity:1;transform:translateX(0)}
