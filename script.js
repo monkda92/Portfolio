@@ -199,6 +199,11 @@ function showPhoto(index) {
   const reveal = () => {
     viewerImage.alt = thumb.alt;
     requestAnimationFrame(() => viewerImage.classList.add('is-ready'));
+    // Adelanta la foto siguiente y la anterior para que las flechas respondan al instante.
+    [1, -1].forEach(step => {
+      const near = activeGallery[(activePhoto + step + activeGallery.length) % activeGallery.length];
+      new Image().src = near.dataset.full;
+    });
   };
 
   if (viewerImage.getAttribute('src') === nextSrc && viewerImage.complete) {

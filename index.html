@@ -82,9 +82,9 @@
   <!-- PORTADA -->
   <section class="hero">
     <h1 class="sr">Abrahan Moncada, diseñador gráfico y creador visual</h1>
-    <picture class="h-fondo"><source media="(max-width: 640px)" srcset="assets/fondo-portada-mobile.webp"><img src="assets/fondo-portada.jpg" alt=""></picture>
-    <picture class="h-retrato"><source media="(max-width: 640px)" srcset="assets/retrato-mobile.webp"><img src="assets/retrato.webp" alt="Retrato de Abrahan Moncada"></picture>
-    <picture class="h-textura"><source media="(max-width: 640px)" srcset="assets/textura-plastico-mobile.webp"><img src="assets/textura-plastico.jpg" alt=""></picture>
+    <picture class="h-fondo"><source media="(max-width: 640px)" srcset="assets/fondo-portada-mobile.webp"><img fetchpriority="high" src="assets/web/fondo-portada.webp" alt=""></picture>
+    <picture class="h-retrato"><source media="(max-width: 640px)" srcset="assets/retrato-mobile.webp"><img src="assets/web/retrato.webp" alt="Retrato de Abrahan Moncada"></picture>
+    <picture class="h-textura"><source media="(max-width: 640px)" srcset="assets/textura-plastico-mobile.webp"><img src="assets/web/textura-plastico.webp" alt=""></picture>
     <img class="h-resume" src="assets/grupo-22.png" alt="">
     <img class="h-firma" src="assets/grupo-9.png" alt="">
   </section>
@@ -94,16 +94,16 @@
     <div class="skills-in">
       <span class="mono skills-label">app skills</span>
       <ul class="tools">
-        <li data-tooltip="Adobe Creative Cloud"><img src="assets/icono-adobe.png" alt="Adobe Creative Cloud"></li>
+        <li data-tooltip="Adobe Creative Cloud"><img loading="lazy" decoding="async" src="assets/icono-adobe.png" alt="Adobe Creative Cloud"></li>
         <li class="chip" style="--c:#31a8ff" data-tooltip="Adobe Photoshop">Ps</li>
         <li class="chip" style="--c:#ff9a00" data-tooltip="Adobe Illustrator">Ai</li>
         <li class="chip" style="--c:#9999ff" data-tooltip="Adobe After Effects">Ae</li>
         <li class="chip" style="--c:#ea77ff" data-tooltip="Adobe Premiere Pro">Pr</li>
         <li class="chip" style="--c:#00e4bb" data-tooltip="Adobe Audition">Au</li>
-        <li data-tooltip="Diseño UX / UI"><img src="assets/icono-ux.png" alt="Diseño UX / UI"></li>
+        <li data-tooltip="Diseño UX / UI"><img loading="lazy" decoding="async" src="assets/icono-ux.png" alt="Diseño UX / UI"></li>
         <li class="chip" style="--c:#ff61f6" data-tooltip="Adobe XD">Xd</li>
-        <li class="chip" style="--c:#ffffff" data-tooltip="Figma"><img class="figma" src="assets/figma.svg" alt="Figma"></li>
-        <li data-tooltip="Inteligencia Artificial"><img class="ia" src="assets/icono-ai.png" alt="Herramientas de IA"></li>
+        <li class="chip" style="--c:#ffffff" data-tooltip="Figma"><img loading="lazy" decoding="async" class="figma" src="assets/figma.svg" alt="Figma"></li>
+        <li data-tooltip="Inteligencia Artificial"><img loading="lazy" decoding="async" class="ia" src="assets/icono-ai.png" alt="Herramientas de IA"></li>
       </ul>
       <span class="mono skills-tags">diseño <i>·</i> edición <i>·</i> experiencias</span>
     </div>
@@ -119,7 +119,7 @@
         <p>A lo largo de mi carrera, <b>he liderado la identidad gráfica de diversas plataformas digitales y producido periodismo visual reconocido a nivel internacional,</b> obteniendo el primer lugar en los Premios IPYS Venezuela y una nominación como finalista al Premio Gabo. Mi enfoque multidisciplinario me permite <b>contar historias que inspiran, generan impacto y logran resultados.</b></p>
       </div>
       <a class="linkedin" href="https://www.linkedin.com/in/monkda92/" target="_blank" rel="noopener">
-        <img src="assets/qr-linkedin.png" alt="Código QR de LinkedIn">
+        <img loading="lazy" decoding="async" src="assets/qr-linkedin.png" alt="Código QR de LinkedIn">
         <span><strong>Visita mi perfil de LinkedIn</strong>y revisa toda mi experiencia laboral y proyectos.</span>
       </a>
     </div>
@@ -133,22 +133,22 @@
         <p class="hint mono"><span>+</span>Desliza para conocer más y haz clic para leer el reportaje</p>
       </div>
       <div class="carousel">
-        <button class="arrow prev" type="button" aria-label="Reconocimientos anteriores"><img src="assets/prev.svg" alt=""></button>
+        <button class="arrow prev" type="button" aria-label="Reconocimientos anteriores"><img loading="lazy" decoding="async" src="assets/prev.svg" alt=""></button>
         <div class="pages" aria-live="polite">
 
           <div class="page">
             <a class="award" href="https://alianza.shorthandstories.com/viaje-devastacion-arco-minero/index.html" target="_blank" rel="noopener">
-              <img class="seal" src="assets/ipys.png" alt="IPYS">
+              <img loading="lazy" decoding="async" class="seal" src="assets/ipys.png" alt="IPYS">
               <strong>Mención Honorífica</strong><b>Premios IPYS Venezuela 2023</b><small>Categoría ‘Periodismo de Investigación’</small>
               <span><b>Viaje a la fosa de la devastación del Arco Minero.</b> Runrun.es</span><time>2023 - Venezuela</time>
             </a>
             <a class="award" href="https://www.connectas.org/especiales/venezuela-bandas-criminales-beisbol/" target="_blank" rel="noopener">
-              <img class="seal" src="assets/ipys.png" alt="IPYS">
+              <img loading="lazy" decoding="async" class="seal" src="assets/ipys.png" alt="IPYS">
               <strong>Mención Honorífica</strong><b>Premios IPYS Venezuela 2022</b><small>Categoría ‘Periodismo de Investigación’</small>
               <span><b>“Pranes” en las Grandes Ligas.</b> Alianza Rebelde Investiga (ARI)</span><time>2022 - Venezuela</time>
             </a>
             <a class="award" href="https://alianza.shorthandstories.com/canaima-el-paraiso-envenenado-por-el-oro/" target="_blank" rel="noopener">
-              <img class="seal" src="assets/ipys.png" alt="IPYS">
+              <img loading="lazy" decoding="async" class="seal" src="assets/ipys.png" alt="IPYS">
               <strong>Primer Lugar</strong><b>Premios IPYS Venezuela 2020</b><small>Categoría ‘Periodismo de Investigación’</small>
               <span><b>Canaima: el paraíso envenenado por el oro.</b> Runrun.es</span><time>2020 - Venezuela</time>
             </a>
@@ -156,17 +156,17 @@
 
           <div class="page">
             <a class="award" href="https://www.connectas.org/especiales/fuga-del-oro-venezolano/pista-de-aterrizaje-1.html" target="_blank" rel="noopener">
-              <img class="seal" src="assets/colpin.png" alt="Colpin">
+              <img loading="lazy" decoding="async" class="seal" src="assets/colpin.png" alt="Colpin">
               <strong>Mención Honorífica</strong><b>Premios Colpin 2019</b>
               <span><b>Fuga del oro venezolano: la ruta de un saqueo oficial.</b> Runrun.es</span><time>2019 - Perú</time>
             </a>
             <a class="award" href="https://www.connectas.org/especiales/fuga-del-oro-venezolano/pista-de-aterrizaje-1.html" target="_blank" rel="noopener">
-              <img class="seal" src="assets/ipys.png" alt="IPYS">
+              <img loading="lazy" decoding="async" class="seal" src="assets/ipys.png" alt="IPYS">
               <strong>Tercer Lugar</strong><b>Premios IPYS Venezuela 2019</b><small>Categoría ‘Periodismo de Investigación’</small>
               <span><b>Fuga del oro venezolano: la ruta de un saqueo oficial.</b> Runrun.es</span><time>2019 - Venezuela</time>
             </a>
             <a class="award" href="https://www.connectas.org/especiales/olp/" target="_blank" rel="noopener">
-              <img class="seal" src="assets/gijn.png" alt="GIJN">
+              <img loading="lazy" decoding="async" class="seal" src="assets/gijn.png" alt="GIJN">
               <strong>Finalista</strong><b>Global Investigative Journalism Network 2018</b><small>Categoría ‘Global Shining Light’</small>
               <span><b>OLP: La máscara del terror en Venezuela.</b> Runrun.es</span><time>2018 - Venezuela</time>
             </a>
@@ -174,24 +174,24 @@
 
           <div class="page">
             <a class="award" href="https://www.connectas.org/especiales/olp/" target="_blank" rel="noopener">
-              <img class="seal" src="assets/gabo.png" alt="Premio Gabo">
+              <img loading="lazy" decoding="async" class="seal" src="assets/gabo.png" alt="Premio Gabo">
               <strong>Finalista</strong><b>Premios Gabo 2018</b><small>Categoría ‘Cobertura’</small>
               <span><b>OLP: La máscara del terror en Venezuela.</b> Runrun.es</span><time>2018 - Venezuela</time>
             </a>
             <a class="award" href="https://www.connectas.org/especiales/olp/" target="_blank" rel="noopener">
-              <img class="seal" src="assets/ipys.png" alt="IPYS">
+              <img loading="lazy" decoding="async" class="seal" src="assets/ipys.png" alt="IPYS">
               <strong>Primer Lugar</strong><b>Premios IPYS Venezuela 2018</b><small>Categoría ‘Periodismo de Investigación’</small>
               <span><b>OLP: La máscara del terror en Venezuela.</b> Runrun.es</span><time>2018 - Venezuela</time>
             </a>
             <a class="award" href="https://www.behance.net/gallery/53337509/Protestas-2017-Runrunesweb" target="_blank" rel="noopener">
-              <img class="seal" src="assets/buena-prensa.png" alt="La Buena Prensa">
+              <img loading="lazy" decoding="async" class="seal" src="assets/buena-prensa.png" alt="La Buena Prensa">
               <strong>Ganador</strong><b>Premios La Buena Prensa 2017</b><small>Categoría ‘Mejor cobertura hecho imprevisto’</small>
               <span><b>Cobertura de las protestas en Venezuela 2017 (Fotógrafo).</b> Runrun.es</span><time>2017 - Venezuela</time>
             </a>
           </div>
 
         </div>
-        <button class="arrow next" type="button" aria-label="Más reconocimientos"><img src="assets/next.svg" alt=""></button>
+        <button class="arrow next" type="button" aria-label="Más reconocimientos"><img loading="lazy" decoding="async" src="assets/next.svg" alt=""></button>
       </div>
     </div>
   </section>
@@ -201,33 +201,33 @@
     <div class="wrap">
       <div class="work-head">
         <h2>conoce<br>mi trabajo</h2>
-        <p class="mono">descubre cada disciplina <img src="assets/flecha-titulo.svg" alt=""></p>
+        <p class="mono">descubre cada disciplina <img loading="lazy" decoding="async" src="assets/flecha-titulo.svg" alt=""></p>
       </div>
       <div class="grid">
         <button type="button" class="card c-web" data-open="modal-web" aria-haspopup="dialog">
-          <picture class="bg"><source media="(max-width: 640px)" srcset="assets/Capa 4-mobile.webp"><img src="assets/Capa 4.jpg" alt="Portada de la selección de especiales web de Abrahan Moncada"></picture>
+          <picture class="bg"><source media="(max-width: 640px)" srcset="assets/Capa 4-mobile.webp"><img loading="lazy" decoding="async" src="assets/web/Capa 4.webp" alt="Portada de la selección de especiales web de Abrahan Moncada"></picture>
           <span class="c-top"><span class="num mono">01 / Digital</span><span class="c-title">Especiales Web.</span></span>
-          <span class="c-bottom mono">4 proyectos<img src="assets/flecha-card-blanca.svg" alt=""></span>
+          <span class="c-bottom mono">4 proyectos<img loading="lazy" decoding="async" src="assets/flecha-card-blanca.svg" alt=""></span>
         </button>
         <article class="card c-diseno">
-          <picture class="bg"><source media="(max-width: 640px)" srcset="assets/SaveClip.App_624698001_18040536410724518_6375208158274050515_n-mobile.webp"><img src="assets/SaveClip.App_624698001_18040536410724518_6375208158274050515_n.jpg" alt="Muestra de proyectos de diseño gráfico de Abrahan Moncada"></picture>
+          <picture class="bg"><source media="(max-width: 640px)" srcset="assets/SaveClip.App_624698001_18040536410724518_6375208158274050515_n-mobile.webp"><img loading="lazy" decoding="async" src="assets/web/SaveClip.App_624698001_18040536410724518_6375208158274050515_n.webp" alt="Muestra de proyectos de diseño gráfico de Abrahan Moncada"></picture>
           <div class="c-top"><span class="num mono">02 / Visual</span><h3 class="c-title">Diseño<br>Gráfico.</h3></div>
-          <span class="c-bottom mono">3 proyectos<img src="assets/flecha-card-diseno.svg" alt=""></span>
+          <span class="c-bottom mono">3 proyectos<img loading="lazy" decoding="async" src="assets/flecha-card-diseno.svg" alt=""></span>
         </article>
         <button type="button" class="card c-audio" data-open="modal-audio" aria-haspopup="dialog">
-          <picture class="bg"><source media="(max-width: 640px)" srcset="assets/audiovisuales/Cucuta/4-mobile.webp"><img src="assets/audiovisuales/Cucuta/4.jpg" alt="Fotografía de la sección de proyectos audiovisuales"></picture>
+          <picture class="bg"><source media="(max-width: 640px)" srcset="assets/audiovisuales/Cucuta/4-mobile.webp"><img loading="lazy" decoding="async" src="assets/web/4.webp" alt="Fotografía de la sección de proyectos audiovisuales"></picture>
           <span class="c-top"><span class="num mono">05 / Foto + Video</span><span class="c-title">Audiovisuales.</span></span>
-          <span class="c-bottom mono">6 proyectos<img src="assets/flecha-card-blanca.svg" alt=""></span>
+          <span class="c-bottom mono">6 proyectos<img loading="lazy" decoding="async" src="assets/flecha-card-blanca.svg" alt=""></span>
         </button>
         <article class="card c-ux">
-          <picture class="bg"><source media="(max-width: 640px)" srcset="assets/Gemini_Generated_Image_cxq2w6cxq2w6cxq2-mobile.webp"><img src="assets/Gemini_Generated_Image_cxq2w6cxq2w6cxq2.jfif" alt="Muestra de proyectos de diseño UX/UI de Abrahan Moncada"></picture>
+          <picture class="bg"><source media="(max-width: 640px)" srcset="assets/Gemini_Generated_Image_cxq2w6cxq2w6cxq2-mobile.webp"><img loading="lazy" decoding="async" src="assets/web/Gemini_Generated_Image_cxq2w6cxq2w6cxq2.webp" alt="Muestra de proyectos de diseño UX/UI de Abrahan Moncada"></picture>
           <div class="c-top"><span class="num mono">03 / Digital</span><h3 class="c-title">UX/UI.</h3></div>
-          <span class="c-bottom mono">3 proyectos<img src="assets/flecha-card-diseno.svg" alt=""></span>
+          <span class="c-bottom mono">3 proyectos<img loading="lazy" decoding="async" src="assets/flecha-card-diseno.svg" alt=""></span>
         </article>
         <button type="button" class="card c-info" data-open="modal-info" aria-haspopup="dialog">
-          <picture class="bg"><source media="(max-width: 640px)" srcset="assets/info-mapa-razeti-ajustada_mesa-de-trabajo-1-copia-4096x6886-mobile.webp"><img src="assets/info-mapa-razeti-ajustada_mesa-de-trabajo-1-copia-4096x6886.jpeg" alt="Vista previa de una infografía del portafolio de Abrahan Moncada"></picture>
+          <picture class="bg"><source media="(max-width: 640px)" srcset="assets/info-mapa-razeti-ajustada_mesa-de-trabajo-1-copia-4096x6886-mobile.webp"><img loading="lazy" decoding="async" src="assets/web/info-mapa-razeti-ajustada_mesa-de-trabajo-1-copia-4096x6886.webp" alt="Vista previa de una infografía del portafolio de Abrahan Moncada"></picture>
           <span class="c-top"><span class="num mono">04 / Data</span><span class="c-title">Infografía.</span></span>
-          <span class="c-bottom mono">5 infografías<img src="assets/flecha-card-data.svg" alt=""></span>
+          <span class="c-bottom mono">5 infografías<img loading="lazy" decoding="async" src="assets/flecha-card-data.svg" alt=""></span>
         </button>
       </div>
     </div>
@@ -243,13 +243,13 @@
       </div>
       <div class="jobs-right">
         <div class="logos">
-          <button type="button" aria-label="EDT Plus" aria-expanded="false" aria-controls="job-0"><img src="assets/logo-edtplus.png" alt="" width="103" height="60"></button>
-          <button type="button" aria-label="Share It Studio" aria-expanded="false" aria-controls="job-1"><img src="assets/logo-shareit.png" alt="" width="103" height="60"></button>
-          <button type="button" aria-label="WeLearn" aria-expanded="false" aria-controls="job-2"><img src="assets/logo-welearn.png" alt="" width="103" height="60"></button>
-          <button type="button" aria-label="BookMedia Corp" aria-expanded="false" aria-controls="job-3"><img src="assets/logo-bookmedia.png" alt="" width="103" height="60"></button>
-          <button type="button" aria-label="VenCorp" aria-expanded="false" aria-controls="job-4"><img src="assets/logo-vencorp.png" alt="" width="103" height="60"></button>
-          <button type="button" aria-label="El Diario" aria-expanded="false" aria-controls="job-5"><img src="assets/logo-eldiario.png" alt="" width="103" height="60"></button>
-          <button type="button" aria-label="Runrun.es" aria-expanded="false" aria-controls="job-6"><img src="assets/logo-runrunes.png" alt="" width="103" height="60"></button>
+          <button type="button" aria-label="EDT Plus" aria-expanded="false" aria-controls="job-0"><img loading="lazy" decoding="async" src="assets/logo-edtplus.png" alt="" width="103" height="60"></button>
+          <button type="button" aria-label="Share It Studio" aria-expanded="false" aria-controls="job-1"><img loading="lazy" decoding="async" src="assets/logo-shareit.png" alt="" width="103" height="60"></button>
+          <button type="button" aria-label="WeLearn" aria-expanded="false" aria-controls="job-2"><img loading="lazy" decoding="async" src="assets/logo-welearn.png" alt="" width="103" height="60"></button>
+          <button type="button" aria-label="BookMedia Corp" aria-expanded="false" aria-controls="job-3"><img loading="lazy" decoding="async" src="assets/logo-bookmedia.png" alt="" width="103" height="60"></button>
+          <button type="button" aria-label="VenCorp" aria-expanded="false" aria-controls="job-4"><img loading="lazy" decoding="async" src="assets/logo-vencorp.png" alt="" width="103" height="60"></button>
+          <button type="button" aria-label="El Diario" aria-expanded="false" aria-controls="job-5"><img loading="lazy" decoding="async" src="assets/logo-eldiario.png" alt="" width="103" height="60"></button>
+          <button type="button" aria-label="Runrun.es" aria-expanded="false" aria-controls="job-6"><img loading="lazy" decoding="async" src="assets/logo-runrunes.png" alt="" width="103" height="60"></button>
         </div>
 
         <article class="job" id="job-0" hidden>
@@ -301,7 +301,7 @@
       <div class="f-actions">
         <a class="btn primary mono" href="mailto:monkda92@gmail.com">escríbeme</a>
         <a class="btn in" href="https://www.linkedin.com/in/monkda92" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
-        <a class="btn mono" href="https://drive.google.com/file/d/17XccME5qcAT5bBiVC9mKu0F_Ez69SAxz/view?usp=sharing" target="_blank" rel="noopener"><img src="assets/descargar.svg" alt="">descargar cv</a>
+        <a class="btn mono" href="https://drive.google.com/file/d/17XccME5qcAT5bBiVC9mKu0F_Ez69SAxz/view?usp=sharing" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="assets/descargar.svg" alt="">descargar cv</a>
       </div>
     </div>
     <div class="f-bottom">
@@ -315,8 +315,8 @@
 <!-- VENTANA: ESPECIALES WEB -->
 <dialog class="modal" id="modal-web" aria-labelledby="modal-web-title">
   <div class="modal-head">
-    <img src="assets/cabecera-web.png" alt="">
-    <button type="button" class="close" aria-label="Cerrar"><img src="assets/cerrar.svg" alt=""></button>
+    <img loading="lazy" decoding="async" src="assets/web/cabecera-web.webp" alt="">
+    <button type="button" class="close" aria-label="Cerrar"><img loading="lazy" decoding="async" src="assets/cerrar.svg" alt=""></button>
     <div>
       <h2 id="modal-web-title">Especiales Web.</h2>
       <p>Trabajos periodísticos en los que he formado<br>parte como colaborador o desarrollador.</p>
@@ -325,7 +325,7 @@
   <div class="modal-list">
     <div class="item">
       <details name="especiales">
-        <summary><span class="meta mono">2019 | Runrun.es - Alianza Rebelde Investiga</span><span class="i-title">BCV: La exprimidora oficial del oro venezolano</span><img src="assets/chevron.svg" alt=""></summary>
+        <summary><span class="meta mono">2019 | Runrun.es - Alianza Rebelde Investiga</span><span class="i-title">BCV: La exprimidora oficial del oro venezolano</span><img loading="lazy" decoding="async" src="assets/chevron.svg" alt=""></summary>
         <div class="details-body">
           <p>Este reportaje de <b>Runrun.es</b> en alianza con Connectas y el Centro Internacional para Periodistas (ICFJ) revela los mecanismos de los cuales se vale el BCV para obtener recursos alternativos y lograr liquidez tras el desmantelamiento de la industria petrolera como principal fuente de ingresos de Venezuela.</p>
         </div>
@@ -334,7 +334,7 @@
     </div>
     <div class="item">
       <details name="especiales">
-        <summary><span class="meta mono">2020 | Runrun.es</span><span class="i-title">COVID-19 en Venezuela: la pandemia de la opacidad</span><img src="assets/chevron.svg" alt=""></summary>
+        <summary><span class="meta mono">2020 | Runrun.es</span><span class="i-title">COVID-19 en Venezuela: la pandemia de la opacidad</span><img loading="lazy" decoding="async" src="assets/chevron.svg" alt=""></summary>
         <div class="details-body">
           <p>Este especial gráfico de <b>Runrun.es</b> revela la opacidad de la información oficial y las irregularidades en el registro de contagios y muertes durante el primer año de la pandemia de COVID-19 en Venezuela, contrastando las declaraciones de los voceros de la administración de Nicolás Maduro con los datos publicados a través de la plataforma estatal</p>
         </div>
@@ -343,7 +343,7 @@
     </div>
     <div class="item">
       <details name="especiales">
-        <summary><span class="meta mono">2022 | Runrun.es - Correo del Caroní - Transparencia Venezuela</span><span class="i-title">Viaje a la fosa de las devastación del Arco Minero</span><img src="assets/chevron.svg" alt=""></summary>
+        <summary><span class="meta mono">2022 | Runrun.es - Correo del Caroní - Transparencia Venezuela</span><span class="i-title">Viaje a la fosa de las devastación del Arco Minero</span><img loading="lazy" decoding="async" src="assets/chevron.svg" alt=""></summary>
         <div class="details-body">
           <p>Esta investigación de Runrun.es y Correo del Caroní, con el apoyo de Transparencia Venezuela, revela la devastación ambiental, la opacidad empresarial y el colapso social provocados por la explotación de oro en el Arco Minero del Orinoco tras la pandemia, documentando la invasión de territorios indígenas, el control de grupos armados y la operación de decenas de empresas vinculadas al poder sin rendición de cuentas.</p>
         </div>
@@ -352,7 +352,7 @@
     </div>
     <div class="item">
       <details name="especiales">
-        <summary><span class="meta mono">2018 | Runrun.es - Connectas</span><span class="i-title">OLP: La máscara del terror oficial en Venezuela</span><img src="assets/chevron.svg" alt=""></summary>
+        <summary><span class="meta mono">2018 | Runrun.es - Connectas</span><span class="i-title">OLP: La máscara del terror oficial en Venezuela</span><img loading="lazy" decoding="async" src="assets/chevron.svg" alt=""></summary>
         <div class="details-body">
           <p>Esta investigación de Runrun.es y CONNECTAS documenta cómo las Operaciones de Liberación del Pueblo (OLP), presentadas como una política para combatir la delincuencia, derivaron en abusos y asesinatos en comunidades vulnerables. A partir de testimonios y registros oficiales, el trabajo reconstruye al menos 44 masacres y 560 muertes atribuidas a estos operativos.</p>
         </div>
@@ -365,8 +365,8 @@
 <!-- VENTANA: INFOGRAFÍA -->
 <dialog class="modal" id="modal-info" aria-labelledby="modal-info-title">
   <div class="modal-head">
-    <img src="assets/info-mapa-razeti-ajustada_mesa-de-trabajo-1-copia-4096x6886.jpeg" alt="">
-    <button type="button" class="close" aria-label="Cerrar"><img src="assets/cerrar.svg" alt=""></button>
+    <img loading="lazy" decoding="async" src="assets/web/info-mapa-razeti-ajustada_mesa-de-trabajo-1-copia-4096x6886.webp" alt="">
+    <button type="button" class="close" aria-label="Cerrar"><img loading="lazy" decoding="async" src="assets/cerrar.svg" alt=""></button>
     <div>
       <h2 id="modal-info-title">Infografía.</h2>
       <p>Periodismo de datos y visualización de información.</p>
@@ -375,7 +375,7 @@
   <div class="info-grid">
     <div class="item info-item">
       <details name="infografias">
-        <summary><span class="meta mono">Proyecto 01</span><span class="i-title">Hospitales en Venezuela, inseguridad hasta los huesos</span><img src="assets/chevron.svg" alt=""></summary>
+        <summary><span class="meta mono">Proyecto 01</span><span class="i-title">Hospitales en Venezuela, inseguridad hasta los huesos</span><img loading="lazy" decoding="async" src="assets/chevron.svg" alt=""></summary>
         <div class="details-body">
           <p class="info-project-intro">La precariedad de los hospitales venezolanos también se refleja en la inseguridad que enfrentan pacientes y trabajadores. Esta investigación documenta cómo el deterioro de la infraestructura y la falta de vigilancia convierten los centros de salud en espacios vulnerables a robos y agresiones.</p>
           <div class="info-project-gallery">
@@ -386,7 +386,7 @@
           data-proyecto="Hospitales en Venezuela, inseguridad hasta los huesos"
           data-texto="Mapa de la cercanía entre el Instituto de Oncología Dr. Luis Razetti y sedes militares y policiales, frente a la respuesta lenta que denuncia el personal de salud."
           data-link="https://www.connectas.org/especiales/hospitales-en-venezuela/">
-          <img src="assets/info-mapa-razeti-ajustada_mesa-de-trabajo-1-copia-4096x6886.jpeg" alt="Infografía Respuesta tardía." loading="lazy" decoding="async">
+          <img src="assets/web/thumbs/info-mapa-razeti-ajustada_mesa-de-trabajo-1-copia-4096x6886.webp" alt="Infografía Respuesta tardía." loading="lazy" decoding="async">
           <span>Respuesta tardía</span>
         </button>
       </div>
@@ -396,7 +396,7 @@
 
     <div class="item info-item">
       <details name="infografias">
-        <summary><span class="meta mono">Proyecto 02</span><span class="i-title">COVID-19 en Venezuela: la pandemia de la opacidad</span><img src="assets/chevron.svg" alt=""></summary>
+        <summary><span class="meta mono">Proyecto 02</span><span class="i-title">COVID-19 en Venezuela: la pandemia de la opacidad</span><img loading="lazy" decoding="async" src="assets/chevron.svg" alt=""></summary>
         <div class="details-body">
           <p class="info-project-intro">La falta de transparencia en las cifras oficiales dificultó conocer el verdadero impacto de la pandemia en Venezuela. Este especial analiza la evolución de los contagios y fallecimientos a través de los datos disponibles y los reportes de las autoridades.</p>
           <p class="info-project-credit">Coautoría: Mayerlin Perdomo y Abrahan Moncada</p>
@@ -409,7 +409,7 @@
           data-proyecto="COVID-19 en Venezuela: la pandemia de la opacidad"
           data-link="https://alianza.shorthandstories.com/Covid-19-en-Venezuela/index.html"
           data-texto="Barras diarias de contagios y muertes reportados en Venezuela entre marzo de 2020 y marzo de 2021.">
-          <img src="assets/infografias/covid-19/contagios-y-muertes.png" alt="Infografía: Contagios y muertes por mes." loading="lazy" decoding="async">
+          <img src="assets/web/thumbs/infografias/covid-19/contagios-y-muertes.webp" alt="Infografía: Contagios y muertes por mes." loading="lazy" decoding="async">
           <span>Contagios y muertes por mes</span>
         </button>
         <button type="button" class="info-thumb"
@@ -420,7 +420,7 @@
           data-proyecto="COVID-19 en Venezuela: la pandemia de la opacidad"
           data-link="https://alianza.shorthandstories.com/Covid-19-en-Venezuela/index.html"
           data-texto="Qué canales y voceros del gobierno comunicaron las cifras de COVID-19 entre el 13 de marzo de 2020 y el 13 de marzo de 2021.">
-          <img src="assets/infografias/covid-19/reportes-canal-vocero.png" alt="Infografía: Reportes por canal y vocero." loading="lazy" decoding="async">
+          <img src="assets/web/thumbs/infografias/covid-19/reportes-canal-vocero.webp" alt="Infografía: Reportes por canal y vocero." loading="lazy" decoding="async">
           <span>Reportes por canal y vocero</span>
         </button>
         <button type="button" class="info-thumb"
@@ -431,7 +431,7 @@
           data-proyecto="COVID-19 en Venezuela: la pandemia de la opacidad"
           data-link="https://alianza.shorthandstories.com/Covid-19-en-Venezuela/index.html"
           data-texto="Cada punto de la espiral ayuda a comparar fallecidos, casos activos y recuperados dentro del total acumulado.">
-          <img src="assets/infografias/covid-19/total-acumulado.png" alt="Infografía: Total acumulado de casos." loading="lazy" decoding="async">
+          <img src="assets/web/thumbs/infografias/covid-19/total-acumulado.webp" alt="Infografía: Total acumulado de casos." loading="lazy" decoding="async">
           <span>Total acumulado de casos</span>
         </button>
         <button type="button" class="info-thumb"
@@ -451,7 +451,7 @@
     </div>
     <div class="item info-item">
       <details name="infografias">
-        <summary><span class="meta mono">Proyecto 03</span><span class="i-title">BCV: la exprimidora oficial del oro venezolano</span><img src="assets/chevron.svg" alt=""></summary>
+        <summary><span class="meta mono">Proyecto 03</span><span class="i-title">BCV: la exprimidora oficial del oro venezolano</span><img loading="lazy" decoding="async" src="assets/chevron.svg" alt=""></summary>
         <div class="details-body">
           <p class="info-project-intro">Esta investigación documenta cómo el Banco Central de Venezuela pasó de resguardar las reservas de oro del país a convertirse en una pieza clave de su comercialización opaca. La infografía explora los vínculos políticos de quienes integraban su directorio.</p>
           <p class="info-project-credit">Coautoría: Mayerlin Perdomo y Abrahan Moncada</p>
@@ -485,7 +485,7 @@
     </div>
     <div class="item info-item">
       <details name="infografias">
-        <summary><span class="meta mono">Proyecto 04</span><span class="i-title">Canaima: el paraíso envenenado por el oro</span><img src="assets/chevron.svg" alt=""></summary>
+        <summary><span class="meta mono">Proyecto 04</span><span class="i-title">Canaima: el paraíso envenenado por el oro</span><img loading="lazy" decoding="async" src="assets/chevron.svg" alt=""></summary>
         <div class="details-body">
           <p class="info-project-intro">Una investigación multimedia sobre la minería de oro dentro del Parque Nacional Canaima. A través de recorridos audiovisuales e infografías interactivas, el proyecto documenta la actividad extractiva y sus consecuencias para el ecosistema y las comunidades de la zona.</p>
           <p class="info-project-credit">Coautoría: Mayerlin Perdomo y Abrahan Moncada</p>
@@ -531,7 +531,7 @@
 
     <div class="item info-item">
       <details name="infografias">
-        <summary><span class="meta mono">Proyecto 05</span><span class="i-title">OLP: la máscara del terror oficial en Venezuela</span><img src="assets/chevron.svg" alt=""></summary>
+        <summary><span class="meta mono">Proyecto 05</span><span class="i-title">OLP: la máscara del terror oficial en Venezuela</span><img loading="lazy" decoding="async" src="assets/chevron.svg" alt=""></summary>
         <div class="details-body">
           <p class="info-project-intro">Esta investigación documenta cómo las Operaciones de Liberación del Pueblo (OLP), presentadas como una política para combatir la delincuencia, derivaron en abusos y asesinatos en comunidades vulnerables. A partir de testimonios y registros oficiales, reconstruye al menos 44 masacres y 560 muertes atribuidas a estos operativos.</p>
           <p class="info-project-credit">Coautoría: Juan Carlos Hernández y Abrahan Moncada</p>
@@ -557,7 +557,7 @@
 
 <!-- FICHA DE INFOGRAFÍA: pieza a la izquierda, proyecto y enlace a la derecha -->
 <dialog class="info-viewer" id="info-viewer" aria-labelledby="iv-titulo">
-  <button type="button" class="viewer-close iv-close" aria-label="Cerrar"><img src="assets/cerrar.svg" alt=""></button>
+  <button type="button" class="viewer-close iv-close" aria-label="Cerrar"><img loading="lazy" decoding="async" src="assets/cerrar.svg" alt=""></button>
   <div class="iv-figure"><img id="iv-img" alt="" title="Clic para acercar o alejar"><iframe id="iv-embed" title="" allowfullscreen hidden></iframe><video id="iv-video" controls autoplay muted playsinline preload="auto" aria-label="Reproductor de video" hidden></video></div>
   <button type="button" class="iv-nav iv-prev" aria-label="Infografía anterior">‹</button>
   <button type="button" class="iv-nav iv-next" aria-label="Infografía siguiente">›</button>
@@ -576,8 +576,8 @@
 <!-- VENTANA: AUDIOVISUALES -->
 <dialog class="modal" id="modal-audio" aria-labelledby="modal-audio-title">
   <div class="modal-head">
-    <img src="assets/audiovisuales/Cucuta/4.jpg" alt="">
-    <button type="button" class="close" aria-label="Cerrar"><img src="assets/cerrar.svg" alt=""></button>
+    <img loading="lazy" decoding="async" src="assets/web/4.webp" alt="">
+    <button type="button" class="close" aria-label="Cerrar"><img loading="lazy" decoding="async" src="assets/cerrar.svg" alt=""></button>
     <div>
       <h2 id="modal-audio-title">Audiovisuales.</h2>
       <p>Coberturas fotográficas y proyectos audiovisuales.</p>
@@ -587,7 +587,7 @@
   <div class="modal-list">
     <div class="item">
       <details name="audiovisuales">
-        <summary><span class="meta mono">2017 | Runrunes · 22 fotografías</span><span class="i-title">Cobertura fotográfica, protestas 2017</span><img src="assets/chevron.svg" alt=""></summary>
+        <summary><span class="meta mono">2017 | Runrunes · 22 fotografías</span><span class="i-title">Cobertura fotográfica, protestas 2017</span><img loading="lazy" decoding="async" src="assets/chevron.svg" alt=""></summary>
         <div class="details-body">
           <p>Registro fotográfico de las protestas en Venezuela durante 2017, realizado para Runrunes.</p>
           <div class="photo-gallery" aria-label="Galería de la cobertura fotográfica de protestas de 2017">
@@ -660,59 +660,59 @@
     </div>
     <div class="item">
       <details name="audiovisuales">
-        <summary><span class="meta mono">2018 | Dejusticia · 16 fotografías</span><span class="i-title">Puente Simón Bolívar: el testigo de una crisis</span><img src="assets/chevron.svg" alt=""></summary>
+        <summary><span class="meta mono">2018 | Dejusticia · 16 fotografías</span><span class="i-title">Puente Simón Bolívar: el testigo de una crisis</span><img loading="lazy" decoding="async" src="assets/chevron.svg" alt=""></summary>
         <div class="details-body">
           <p>Registro fotográfico de la crisis humanitaria en la frontera entre Venezuela y Colombia. Las imágenes documentan el tránsito de quienes cruzan el Puente Internacional Simón Bolívar en busca de alimentos, atención médica y nuevas oportunidades, así como los cambios en la vida cotidiana de San Antonio y La Parada.</p>
           <p class="photo-credit">Fotografías y videos: Abrahan David Moncada.</p>
           <a class="article-source mono" href="https://www.dejusticia.org/especiales/cucuta-salida-de-emergencia/puente-simon-bolivar.html" target="_blank" rel="noopener">Leer reportaje en Dejusticia ↗</a>
           <div class="photo-gallery" aria-label="Galería: Puente Simón Bolívar, el testigo de una crisis">
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/Cucuta/1.jpg" aria-label="Ampliar fotografía 1">
-              <img src="assets/audiovisuales/Cucuta/1.jpg" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/Cucuta/1.webp" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/Cucuta/1 (1).jpg" aria-label="Ampliar fotografía 2">
-              <img src="assets/audiovisuales/Cucuta/1 (1).jpg" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/Cucuta/1 (1).webp" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/Cucuta/2.jpg" aria-label="Ampliar fotografía 3">
-              <img src="assets/audiovisuales/Cucuta/2.jpg" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/Cucuta/2.webp" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/Cucuta/22.jpg" aria-label="Ampliar fotografía 4">
-              <img src="assets/audiovisuales/Cucuta/22.jpg" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/Cucuta/22.webp" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/Cucuta/3.jpg" aria-label="Ampliar fotografía 5">
-              <img src="assets/audiovisuales/Cucuta/3.jpg" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/Cucuta/3.webp" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/Cucuta/33.jpg" aria-label="Ampliar fotografía 6">
-              <img src="assets/audiovisuales/Cucuta/33.jpg" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/Cucuta/33.webp" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/Cucuta/4.jpg" aria-label="Ampliar fotografía 7">
-              <img src="assets/audiovisuales/Cucuta/4.jpg" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/Cucuta/4.webp" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/Cucuta/44.jpg" aria-label="Ampliar fotografía 8">
-              <img src="assets/audiovisuales/Cucuta/44.jpg" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/Cucuta/44.webp" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/Cucuta/5.jpg" aria-label="Ampliar fotografía 9">
-              <img src="assets/audiovisuales/Cucuta/5.jpg" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/Cucuta/5.webp" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/Cucuta/55.jpg" aria-label="Ampliar fotografía 10">
-              <img src="assets/audiovisuales/Cucuta/55.jpg" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/Cucuta/55.webp" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/Cucuta/6.jpg" aria-label="Ampliar fotografía 11">
-              <img src="assets/audiovisuales/Cucuta/6.jpg" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/Cucuta/6.webp" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/Cucuta/7.jpg" aria-label="Ampliar fotografía 12">
-              <img src="assets/audiovisuales/Cucuta/7.jpg" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/Cucuta/7.webp" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/Cucuta/8.jpg" aria-label="Ampliar fotografía 13">
-              <img src="assets/audiovisuales/Cucuta/8.jpg" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/Cucuta/8.webp" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/Cucuta/9.jpg" aria-label="Ampliar fotografía 14">
-              <img src="assets/audiovisuales/Cucuta/9.jpg" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/Cucuta/9.webp" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/Cucuta/mujer-nino.jpg" aria-label="Ampliar fotografía 15">
-              <img src="assets/audiovisuales/Cucuta/mujer-nino.jpg" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/Cucuta/mujer-nino.webp" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/Cucuta/seyder.jpg" aria-label="Ampliar fotografía 16">
-              <img src="assets/audiovisuales/Cucuta/seyder.jpg" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/Cucuta/seyder.webp" alt="Cobertura fotográfica del Puente Internacional Simón Bolívar y la crisis migratoria en la frontera colombo-venezolana." loading="lazy" decoding="async">
             </button>
           </div>
         </div>
@@ -720,34 +720,34 @@
     </div>
     <div class="item">
       <details name="audiovisuales">
-        <summary><span class="meta mono">2020 | Salud con lupa · 8 fotografías</span><span class="i-title">El parto robado</span><img src="assets/chevron.svg" alt=""></summary>
+        <summary><span class="meta mono">2020 | Salud con lupa · 8 fotografías</span><span class="i-title">El parto robado</span><img loading="lazy" decoding="async" src="assets/chevron.svg" alt=""></summary>
         <div class="details-body">
           <p>Especial colaborativo sobre violencia obstétrica en América Latina, liderado por Salud con lupa junto a medios aliados como Runrun.es, con testimonios de mujeres de seis países. Realicé la fotografía de dos reportajes en Venezuela: el rechazo de los hospitales a mujeres en trabajo de parto y el abandono de las gestantes seropositivas.</p>
           <a class="article-source mono" href="https://saludconlupa.com/series/el-parto-robado/" target="_blank" rel="noopener">Ver el especial en Salud con lupa ↗</a>
           <div class="photo-gallery" aria-label="Galería: El parto robado">
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/el-parto-robado/01-madre-y-bebe-pasillo.jpg" aria-label="Ampliar fotografía 1">
-              <img src="assets/audiovisuales/el-parto-robado/01-madre-y-bebe-pasillo.jpg" alt="Mujer abraza a un bebé en un pasillo enrejado." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/el-parto-robado/01-madre-y-bebe-pasillo.webp" alt="Mujer abraza a un bebé en un pasillo enrejado." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/el-parto-robado/02-manos.jpg" aria-label="Ampliar fotografía 2">
-              <img src="assets/audiovisuales/el-parto-robado/02-manos.jpg" alt="Mano de un bebé sujeta el dedo de una persona adulta." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/el-parto-robado/02-manos.webp" alt="Mano de un bebé sujeta el dedo de una persona adulta." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/el-parto-robado/03-pasillo.jpg" aria-label="Ampliar fotografía 3">
-              <img src="assets/audiovisuales/el-parto-robado/03-pasillo.jpg" alt="Mujer con un bebé en brazos camina por el pasillo de un edificio." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/el-parto-robado/03-pasillo.webp" alt="Mujer con un bebé en brazos camina por el pasillo de un edificio." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/el-parto-robado/04-alimentacion.jpg" aria-label="Ampliar fotografía 4">
-              <img src="assets/audiovisuales/el-parto-robado/04-alimentacion.jpg" alt="Bebé come sentado en el regazo de una mujer." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/el-parto-robado/04-alimentacion.webp" alt="Bebé come sentado en el regazo de una mujer." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/el-parto-robado/05-contraluz.jpg" aria-label="Ampliar fotografía 5">
-              <img src="assets/audiovisuales/el-parto-robado/05-contraluz.jpg" alt="Silueta a contraluz de una mujer con un bebé junto a una ventana." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/el-parto-robado/05-contraluz.webp" alt="Silueta a contraluz de una mujer con un bebé junto a una ventana." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/el-parto-robado/06-pies.jpg" aria-label="Ampliar fotografía 6">
-              <img src="assets/audiovisuales/el-parto-robado/06-pies.jpg" alt="Primer plano de los pies de un bebé." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/el-parto-robado/06-pies.webp" alt="Primer plano de los pies de un bebé." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/el-parto-robado/07-beso.jpg" aria-label="Ampliar fotografía 7">
-              <img src="assets/audiovisuales/el-parto-robado/07-beso.jpg" alt="Persona adulta acerca su rostro a un bebé." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/el-parto-robado/07-beso.webp" alt="Persona adulta acerca su rostro a un bebé." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/el-parto-robado/08-mano-y-manta.jpg" aria-label="Ampliar fotografía 8">
-              <img src="assets/audiovisuales/el-parto-robado/08-mano-y-manta.jpg" alt="Mano de un bebé sostiene el dedo de una mujer." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/el-parto-robado/08-mano-y-manta.webp" alt="Mano de un bebé sostiene el dedo de una mujer." loading="lazy" decoding="async">
             </button>
           </div>
         </div>
@@ -755,40 +755,40 @@
     </div>
     <div class="item">
       <details name="audiovisuales">
-        <summary><span class="meta mono">2022 | El Diario · 10 fotografías</span><span class="i-title">Cobertura Nazareno de San Pablo</span><img src="assets/chevron.svg" alt=""></summary>
+        <summary><span class="meta mono">2022 | El Diario · 10 fotografías</span><span class="i-title">Cobertura Nazareno de San Pablo</span><img loading="lazy" decoding="async" src="assets/chevron.svg" alt=""></summary>
         <div class="details-body">
           <p>Registro de la preparación del Nazareno de San Pablo para reencontrarse con sus devotos en Caracas, en la Semana Santa de 2022. El reportaje contextualiza el regreso de las celebraciones presenciales y la actividad en la Basílica de Santa Teresa, luego de dos años marcados por la pandemia.</p>
           <a class="article-source mono" href="https://eldiario.com/2022/04/10/el-nazareno-de-san-pablo-caracas/" target="_blank" rel="noopener">Leer reportaje en El Diario ↗</a>
           <div class="photo-gallery" aria-label="Galería: Cobertura Nazareno de San Pablo">
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/nazareno-2022/DSC07228.jpg" aria-label="Ampliar fotografía 1">
-              <img src="assets/audiovisuales/nazareno-2022/DSC07228.jpg" alt="Altar con ofrendas florales moradas, un girasol y una estampa enmarcada del Nazareno de San Pablo." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/nazareno-2022/DSC07228.webp" alt="Altar con ofrendas florales moradas, un girasol y una estampa enmarcada del Nazareno de San Pablo." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/nazareno-2022/DSC07232.jpg" aria-label="Ampliar fotografía 2">
-              <img src="assets/audiovisuales/nazareno-2022/DSC07232.jpg" alt="Devota reza frente al altar adornado con orquídeas moradas y cirios en la Basílica de Santa Teresa." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/nazareno-2022/DSC07232.webp" alt="Devota reza frente al altar adornado con orquídeas moradas y cirios en la Basílica de Santa Teresa." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/nazareno-2022/DSC07236.jpg" aria-label="Ampliar fotografía 3">
-              <img src="assets/audiovisuales/nazareno-2022/DSC07236.jpg" alt="Primer plano del rostro del Nazareno de San Pablo con su corona de espinas y túnica bordada en oro." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/nazareno-2022/DSC07236.webp" alt="Primer plano del rostro del Nazareno de San Pablo con su corona de espinas y túnica bordada en oro." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/nazareno-2022/DSC07237.jpg" aria-label="Ampliar fotografía 4">
-              <img src="assets/audiovisuales/nazareno-2022/DSC07237.jpg" alt="Detalle de la imagen del Nazareno de San Pablo cargando la cruz durante los preparativos de Semana Santa." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/nazareno-2022/DSC07237.webp" alt="Detalle de la imagen del Nazareno de San Pablo cargando la cruz durante los preparativos de Semana Santa." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/nazareno-2022/DSC07239.jpg" aria-label="Ampliar fotografía 5">
-              <img src="assets/audiovisuales/nazareno-2022/DSC07239.jpg" alt="Vista cercana de la talla del Nazareno de San Pablo y los bordados dorados de su vestimenta morada." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/nazareno-2022/DSC07239.webp" alt="Vista cercana de la talla del Nazareno de San Pablo y los bordados dorados de su vestimenta morada." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/nazareno-2022/DSC07240.jpg" aria-label="Ampliar fotografía 6">
-              <img src="assets/audiovisuales/nazareno-2022/DSC07240.jpg" alt="Plano medio de la escultura del Nazareno de San Pablo con la cruz sobre el hombro." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/nazareno-2022/DSC07240.webp" alt="Plano medio de la escultura del Nazareno de San Pablo con la cruz sobre el hombro." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/nazareno-2022/DSC07242.jpg" aria-label="Ampliar fotografía 7">
-              <img src="assets/audiovisuales/nazareno-2022/DSC07242.jpg" alt="La imagen del Nazareno de San Pablo vista a través de los cristales de su nicho en el templo." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/nazareno-2022/DSC07242.webp" alt="La imagen del Nazareno de San Pablo vista a través de los cristales de su nicho en el templo." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/nazareno-2022/DSC07243.jpg" aria-label="Ampliar fotografía 8">
-              <img src="assets/audiovisuales/nazareno-2022/DSC07243.jpg" alt="Perspectiva lateral del Nazareno de San Pablo dentro de su vitrina antes de la procesión." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/nazareno-2022/DSC07243.webp" alt="Perspectiva lateral del Nazareno de San Pablo dentro de su vitrina antes de la procesión." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/nazareno-2022/DSC07252.jpg" aria-label="Ampliar fotografía 9">
-              <img src="assets/audiovisuales/nazareno-2022/DSC07252.jpg" alt="Detalle arquitectónico de la cúpula pintada y el escudo de la Basílica de Santa Teresa en Caracas." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/nazareno-2022/DSC07252.webp" alt="Detalle arquitectónico de la cúpula pintada y el escudo de la Basílica de Santa Teresa en Caracas." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/nazareno-2022/DSC07253.jpg" aria-label="Ampliar fotografía 10">
-              <img src="assets/audiovisuales/nazareno-2022/DSC07253.jpg" alt="Trabajos de montaje y acondicionamiento en el interior de la Basílica de Santa Teresa previos a la Semana Santa." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/nazareno-2022/DSC07253.webp" alt="Trabajos de montaje y acondicionamiento en el interior de la Basílica de Santa Teresa previos a la Semana Santa." loading="lazy" decoding="async">
             </button>
           </div>
         </div>
@@ -796,40 +796,40 @@
     </div>
     <div class="item">
       <details name="audiovisuales">
-        <summary><span class="meta mono">2022 | El Diario · 10 fotografías</span><span class="i-title">Tradición de los Palmeros de Chacao</span><img src="assets/chevron.svg" alt=""></summary>
+        <summary><span class="meta mono">2022 | El Diario · 10 fotografías</span><span class="i-title">Tradición de los Palmeros de Chacao</span><img loading="lazy" decoding="async" src="assets/chevron.svg" alt=""></summary>
         <div class="details-body">
           <p>Registro de la tradición de la Palma Bendita y de los preparativos de los Palmeros de Chacao para regresar al Ávila tras dos años de interrupción por la pandemia. El reportaje aborda la memoria de la cofradía, el recorrido en el Waraira Repano y el vínculo entre la tradición cultural y el cuidado ambiental.</p>
           <a class="article-source mono" href="https://eldiario.com/2022/04/07/tradicion-palmeros-chacao-el-avila/" target="_blank" rel="noopener">Leer reportaje en El Diario ↗</a>
           <div class="photo-gallery" aria-label="Galería: Tradición de los Palmeros de Chacao">
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/palmeros-2022/DSC07181-1536x1024.jpg.webp" aria-label="Ampliar fotografía 1">
-              <img src="assets/audiovisuales/palmeros-2022/DSC07181-1536x1024.jpg.webp" alt="Integrante de los Palmeros de Chacao relata la historia de la cofradía durante la entrevista." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/palmeros-2022/DSC07181-1536x1024.jpg.webp" alt="Integrante de los Palmeros de Chacao relata la historia de la cofradía durante la entrevista." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/palmeros-2022/DSC07215-1536x1024.jpg.webp" aria-label="Ampliar fotografía 2">
-              <img src="assets/audiovisuales/palmeros-2022/DSC07215-1536x1024.jpg.webp" alt="Fotografía histórica en blanco y negro de un palmero sosteniendo un haz de palma bendita." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/palmeros-2022/DSC07215-1536x1024.jpg.webp" alt="Fotografía histórica en blanco y negro de un palmero sosteniendo un haz de palma bendita." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/palmeros-2022/DSC07146-1536x1024.jpg.webp" aria-label="Ampliar fotografía 3">
-              <img src="assets/audiovisuales/palmeros-2022/DSC07146-1536x1024.jpg.webp" alt="Pieza artística y cámara fotográfica suspendidas en la exposición conmemorativa sobre los Palmeros de Chacao." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/palmeros-2022/DSC07146-1536x1024.jpg.webp" alt="Pieza artística y cámara fotográfica suspendidas en la exposición conmemorativa sobre los Palmeros de Chacao." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/palmeros-2022/DSC07206-1536x1024.jpg.webp" aria-label="Ampliar fotografía 4">
-              <img src="assets/audiovisuales/palmeros-2022/DSC07206-1536x1024.jpg.webp" alt="Miembro de la cofradía señala registros históricos en la muestra documental sobre los Palmeros de Chacao." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/palmeros-2022/DSC07206-1536x1024.jpg.webp" alt="Miembro de la cofradía señala registros históricos en la muestra documental sobre los Palmeros de Chacao." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/palmeros-2022/DSC07214-1536x1024.jpg.webp" aria-label="Ampliar fotografía 5">
-              <img src="assets/audiovisuales/palmeros-2022/DSC07214-1536x1024.jpg.webp" alt="Registro de archivo de un grupo de palmeros posando con haces de palma bendita tras descender del Ávila." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/palmeros-2022/DSC07214-1536x1024.jpg.webp" alt="Registro de archivo de un grupo de palmeros posando con haces de palma bendita tras descender del Ávila." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/palmeros-2022/DSC07153-1536x1024.jpg.webp" aria-label="Ampliar fotografía 6">
-              <img src="assets/audiovisuales/palmeros-2022/DSC07153-1536x1024.jpg.webp" alt="Retrato expuesto de niños palmeros cargando hojas de palma bendita como relevo generacional." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/palmeros-2022/DSC07153-1536x1024.jpg.webp" alt="Retrato expuesto de niños palmeros cargando hojas de palma bendita como relevo generacional." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/palmeros-2022/DSC07194-1536x1024.jpg.webp" aria-label="Ampliar fotografía 7">
-              <img src="assets/audiovisuales/palmeros-2022/DSC07194-1536x1024.jpg.webp" alt="Detalle del emblema bordado de los Palmeros de Chacao y el collar de peonías con crucifijo." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/palmeros-2022/DSC07194-1536x1024.jpg.webp" alt="Detalle del emblema bordado de los Palmeros de Chacao y el collar de peonías con crucifijo." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/palmeros-2022/DSC07165-1536x1024.jpg.webp" aria-label="Ampliar fotografía 8">
-              <img src="assets/audiovisuales/palmeros-2022/DSC07165-1536x1024.jpg.webp" alt="Vista general de la exposición fotográfica dedicada a la tradición de los Palmeros de Chacao." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/palmeros-2022/DSC07165-1536x1024.jpg.webp" alt="Vista general de la exposición fotográfica dedicada a la tradición de los Palmeros de Chacao." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/palmeros-2022/DSC07217-1536x1024.jpg.webp" aria-label="Ampliar fotografía 9">
-              <img src="assets/audiovisuales/palmeros-2022/DSC07217-1536x1024.jpg.webp" alt="Fotografía documental del recorrido de los Palmeros de Chacao por las calles del municipio." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/palmeros-2022/DSC07217-1536x1024.jpg.webp" alt="Fotografía documental del recorrido de los Palmeros de Chacao por las calles del municipio." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/palmeros-2022/DSC07150-1536x1024.jpg.webp" aria-label="Ampliar fotografía 10">
-              <img src="assets/audiovisuales/palmeros-2022/DSC07150-1536x1024.jpg.webp" alt="Retrato en gran formato de un palmero veterano portando un haz de palma sobre el hombro." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/palmeros-2022/DSC07150-1536x1024.jpg.webp" alt="Retrato en gran formato de un palmero veterano portando un haz de palma sobre el hombro." loading="lazy" decoding="async">
             </button>
           </div>
         </div>
@@ -837,178 +837,178 @@
     </div>
     <div class="item">
       <details name="audiovisuales">
-        <summary><span class="meta mono">2022 | El Diario · 56 fotografías</span><span class="i-title">Drag Queen en Venezuela</span><img src="assets/chevron.svg" alt=""></summary>
+        <summary><span class="meta mono">2022 | El Diario · 56 fotografías</span><span class="i-title">Drag Queen en Venezuela</span><img loading="lazy" decoding="async" src="assets/chevron.svg" alt=""></summary>
         <div class="details-body">
           <p>Cobertura del proceso de transformación y preparación de artistas drag venezolanos durante su participación en la obra teatral Histeria. El reportaje acompaña a Deus Queen, Drag Kilian, Drilo Queen y otros participantes, y muestra el trabajo, las experiencias y los retos detrás de este arte escénico.</p>
           <a class="article-source mono" href="https://eldiario.com/2022/04/30/drag-queen-en-venezuela/" target="_blank" rel="noopener">Leer reportaje en El Diario ↗</a>
           <div class="photo-gallery" aria-label="Galería: Drag Queen en Venezuela">
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-portada.jpg" aria-label="Ampliar fotografía 1">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-portada.jpg" alt="Drag Queen en Venezuela — retrato principal de la cobertura." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-portada.webp" alt="Drag Queen en Venezuela — retrato principal de la cobertura." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-1.jpg" aria-label="Ampliar fotografía 2">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-1.jpg" alt="Estuche abierto con brochas y pinceles de maquillaje sobre la mesa del camerino." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-1.webp" alt="Estuche abierto con brochas y pinceles de maquillaje sobre la mesa del camerino." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-2.jpg" aria-label="Ampliar fotografía 3">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-2.jpg" alt="Artista se coloca medias de malla mientras sus compañeros avanzan con el maquillaje en el camerino." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-2.webp" alt="Artista se coloca medias de malla mientras sus compañeros avanzan con el maquillaje en el camerino." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-3.jpg" aria-label="Ampliar fotografía 4">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-3.jpg" alt="Envases de pigmentos brillantes y paletas de sombras dispuestos para la caracterización escénica." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-3.webp" alt="Envases de pigmentos brillantes y paletas de sombras dispuestos para la caracterización escénica." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-4.jpg" aria-label="Ampliar fotografía 5">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-4.jpg" alt="Participante conversa en el camerino durante la etapa inicial de maquillaje." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-4.webp" alt="Participante conversa en el camerino durante la etapa inicial de maquillaje." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-5.jpg" aria-label="Ampliar fotografía 6">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-5.jpg" alt="Artista aplica trazos de color fucsia y azul en los ojos de su compañero durante la preparación." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-5.webp" alt="Artista aplica trazos de color fucsia y azul en los ojos de su compañero durante la preparación." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-6.jpg" aria-label="Ampliar fotografía 7">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-6.jpg" alt="Detalle cercano del delineado y difuminado de cejas y párpados con pincel fino." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-6.webp" alt="Detalle cercano del delineado y difuminado de cejas y párpados con pincel fino." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-7.jpg" aria-label="Ampliar fotografía 8">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-7.jpg" alt="Perfil a contraluz durante la aplicación de sombras y contorno facial en el camerino." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-7.webp" alt="Perfil a contraluz durante la aplicación de sombras y contorno facial en el camerino." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-8.jpg" aria-label="Ampliar fotografía 9">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-8.jpg" alt="Primer plano de un artista recibiendo el trazado de sus nuevas cejas antes del espectáculo." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-8.webp" alt="Primer plano de un artista recibiendo el trazado de sus nuevas cejas antes del espectáculo." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-9.jpg" aria-label="Ampliar fotografía 10">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-9.jpg" alt="Artista con maquillaje escénico en tonos verdes y azules recibe ayuda para ajustar su vestuario." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-9.webp" alt="Artista con maquillaje escénico en tonos verdes y azules recibe ayuda para ajustar su vestuario." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-10.jpg" aria-label="Ampliar fotografía 11">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-10.jpg" alt="Drag Queen en Venezuela — preparativos y vestuario en camerino." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-10.webp" alt="Drag Queen en Venezuela — preparativos y vestuario en camerino." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-11.jpg" aria-label="Ampliar fotografía 12">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-11.jpg" alt="Drag Queen en Venezuela — caracterización y detalles escénicos." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-11.webp" alt="Drag Queen en Venezuela — caracterización y detalles escénicos." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-12.jpg" aria-label="Ampliar fotografía 13">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-12.jpg" alt="Drag Queen en Venezuela — proceso de transformación artística." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-12.webp" alt="Drag Queen en Venezuela — proceso de transformación artística." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-13.jpg" aria-label="Ampliar fotografía 14">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-13.jpg" alt="Drag Queen en Venezuela — ensayos y ajustes previos a salir a escena." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-13.webp" alt="Drag Queen en Venezuela — ensayos y ajustes previos a salir a escena." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-14.jpg" aria-label="Ampliar fotografía 15">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-14.jpg" alt="Drag Queen en Venezuela — retrato durante la función teatral Histeria." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-14.webp" alt="Drag Queen en Venezuela — retrato durante la función teatral Histeria." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-15.jpg" aria-label="Ampliar fotografía 16">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-15.jpg" alt="Drag Queen en Venezuela — puesta en escena e iluminación teatral." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-15.webp" alt="Drag Queen en Venezuela — puesta en escena e iluminación teatral." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-16.jpg" aria-label="Ampliar fotografía 17">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-16.jpg" alt="Drag Queen en Venezuela — interpretación en vivo sobre las tablas." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-16.webp" alt="Drag Queen en Venezuela — interpretación en vivo sobre las tablas." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-18.jpg" aria-label="Ampliar fotografía 18">
-              <img src="assets/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-18.jpg" alt="Drag Queen en Venezuela — cierre de la presentación en la obra Histeria." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/drag-queen-arte-transformacion-venezuela-18.webp" alt="Drag Queen en Venezuela — cierre de la presentación en la obra Histeria." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/DSC07271.jpg" aria-label="Ampliar fotografía 19">
-              <img src="assets/audiovisuales/dragqueen-2022/DSC07271.jpg" alt="Cobertura Drag Queen en Venezuela — registro documental detrás de escena." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/DSC07271.webp" alt="Cobertura Drag Queen en Venezuela — registro documental detrás de escena." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/DSC07287.jpg" aria-label="Ampliar fotografía 20">
-              <img src="assets/audiovisuales/dragqueen-2022/DSC07287.jpg" alt="Cobertura Drag Queen en Venezuela — detalles de camerino y preparación." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/DSC07287.webp" alt="Cobertura Drag Queen en Venezuela — detalles de camerino y preparación." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/DSC07309.jpg" aria-label="Ampliar fotografía 21">
-              <img src="assets/audiovisuales/dragqueen-2022/DSC07309.jpg" alt="Cobertura Drag Queen en Venezuela — proceso de maquillaje y peinado." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/DSC07309.webp" alt="Cobertura Drag Queen en Venezuela — proceso de maquillaje y peinado." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/DSC07313.jpg" aria-label="Ampliar fotografía 22">
-              <img src="assets/audiovisuales/dragqueen-2022/DSC07313.jpg" alt="Cobertura Drag Queen en Venezuela — retrato durante la caracterización." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/DSC07313.webp" alt="Cobertura Drag Queen en Venezuela — retrato durante la caracterización." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/DSC07325.jpg" aria-label="Ampliar fotografía 23">
-              <img src="assets/audiovisuales/dragqueen-2022/DSC07325.jpg" alt="Cobertura Drag Queen en Venezuela — compañeros en el camerino." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/DSC07325.webp" alt="Cobertura Drag Queen en Venezuela — compañeros en el camerino." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/DSC07331.jpg" aria-label="Ampliar fotografía 24">
-              <img src="assets/audiovisuales/dragqueen-2022/DSC07331.jpg" alt="Cobertura Drag Queen en Venezuela — detalles del vestuario escénico." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/DSC07331.webp" alt="Cobertura Drag Queen en Venezuela — detalles del vestuario escénico." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/DSC07342.jpg" aria-label="Ampliar fotografía 25">
-              <img src="assets/audiovisuales/dragqueen-2022/DSC07342.jpg" alt="Cobertura Drag Queen en Venezuela — últimos retoques antes de la función." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/DSC07342.webp" alt="Cobertura Drag Queen en Venezuela — últimos retoques antes de la función." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/DSC07343.jpg" aria-label="Ampliar fotografía 26">
-              <img src="assets/audiovisuales/dragqueen-2022/DSC07343.jpg" alt="Cobertura Drag Queen en Venezuela — expresión artística en preparación." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/DSC07343.webp" alt="Cobertura Drag Queen en Venezuela — expresión artística en preparación." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/DSC07345.jpg" aria-label="Ampliar fotografía 27">
-              <img src="assets/audiovisuales/dragqueen-2022/DSC07345.jpg" alt="Cobertura Drag Queen en Venezuela — atmósfera previa al espectáculo." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/DSC07345.webp" alt="Cobertura Drag Queen en Venezuela — atmósfera previa al espectáculo." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/DSC07355.jpg" aria-label="Ampliar fotografía 28">
-              <img src="assets/audiovisuales/dragqueen-2022/DSC07355.jpg" alt="Cobertura Drag Queen en Venezuela — escena del elenco en preparación." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/DSC07355.webp" alt="Cobertura Drag Queen en Venezuela — escena del elenco en preparación." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/DSC07360.jpg" aria-label="Ampliar fotografía 29">
-              <img src="assets/audiovisuales/dragqueen-2022/DSC07360.jpg" alt="Cobertura Drag Queen en Venezuela — retrato en primer plano." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/DSC07360.webp" alt="Cobertura Drag Queen en Venezuela — retrato en primer plano." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/DSC07365.jpg" aria-label="Ampliar fotografía 30">
-              <img src="assets/audiovisuales/dragqueen-2022/DSC07365.jpg" alt="Cobertura Drag Queen en Venezuela — momento en trasbastidores." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/DSC07365.webp" alt="Cobertura Drag Queen en Venezuela — momento en trasbastidores." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/DSC07378.jpg" aria-label="Ampliar fotografía 31">
-              <img src="assets/audiovisuales/dragqueen-2022/DSC07378.jpg" alt="Cobertura Drag Queen en Venezuela — detalles de accesorios y maquillaje." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/DSC07378.webp" alt="Cobertura Drag Queen en Venezuela — detalles de accesorios y maquillaje." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/DSC07386.jpg" aria-label="Ampliar fotografía 32">
-              <img src="assets/audiovisuales/dragqueen-2022/DSC07386.jpg" alt="Cobertura Drag Queen en Venezuela — interacción entre artistas en camerino." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/DSC07386.webp" alt="Cobertura Drag Queen en Venezuela — interacción entre artistas en camerino." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/DSC07393.jpg" aria-label="Ampliar fotografía 33">
-              <img src="assets/audiovisuales/dragqueen-2022/DSC07393.jpg" alt="Cobertura Drag Queen en Venezuela — retrato escénico antes de salir a escena." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/DSC07393.webp" alt="Cobertura Drag Queen en Venezuela — retrato escénico antes de salir a escena." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/DSC07397.jpg" aria-label="Ampliar fotografía 34">
-              <img src="assets/audiovisuales/dragqueen-2022/DSC07397.jpg" alt="Cobertura Drag Queen en Venezuela — cierre de la jornada en camerinos." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/DSC07397.webp" alt="Cobertura Drag Queen en Venezuela — cierre de la jornada en camerinos." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0009.jpg" aria-label="Ampliar fotografía 35">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0009.jpg" alt="Obra teatral Histeria — escena de apertura." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0009.webp" alt="Obra teatral Histeria — escena de apertura." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0013.jpg" aria-label="Ampliar fotografía 36">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0013.jpg" alt="Obra teatral Histeria — presentación sobre el escenario." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0013.webp" alt="Obra teatral Histeria — presentación sobre el escenario." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0030.jpg" aria-label="Ampliar fotografía 37">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0030.jpg" alt="Obra teatral Histeria — desempeño escénico." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0030.webp" alt="Obra teatral Histeria — desempeño escénico." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0031.jpg" aria-label="Ampliar fotografía 38">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0031.jpg" alt="Obra teatral Histeria — retrato bajo luces de teatro." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0031.webp" alt="Obra teatral Histeria — retrato bajo luces de teatro." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0032.jpg" aria-label="Ampliar fotografía 39">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0032.jpg" alt="Obra teatral Histeria — expresión y movimiento en escena." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0032.webp" alt="Obra teatral Histeria — expresión y movimiento en escena." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0036.jpg" aria-label="Ampliar fotografía 40">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0036.jpg" alt="Obra teatral Histeria — momento dramático de la función." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0036.webp" alt="Obra teatral Histeria — momento dramático de la función." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0044.jpg" aria-label="Ampliar fotografía 41">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0044.jpg" alt="Obra teatral Histeria — interpretación artística en vivo." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0044.webp" alt="Obra teatral Histeria — interpretación artística en vivo." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0046.jpg" aria-label="Ampliar fotografía 42">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0046.jpg" alt="Obra teatral Histeria — detalle de vestuario e iluminación." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0046.webp" alt="Obra teatral Histeria — detalle de vestuario e iluminación." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0054.jpg" aria-label="Ampliar fotografía 43">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0054.jpg" alt="Obra teatral Histeria — escena musical." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0054.webp" alt="Obra teatral Histeria — escena musical." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0062.jpg" aria-label="Ampliar fotografía 44">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0062.jpg" alt="Obra teatral Histeria — interacción del elenco en escena." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0062.webp" alt="Obra teatral Histeria — interacción del elenco en escena." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0063.jpg" aria-label="Ampliar fotografía 45">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0063.jpg" alt="Obra teatral Histeria — coreografía y despliegue escénico." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0063.webp" alt="Obra teatral Histeria — coreografía y despliegue escénico." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0065.jpg" aria-label="Ampliar fotografía 46">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0065.jpg" alt="Obra teatral Histeria — plano medio durante el espectáculo." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0065.webp" alt="Obra teatral Histeria — plano medio durante el espectáculo." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0066.jpg" aria-label="Ampliar fotografía 47">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0066.jpg" alt="Obra teatral Histeria — momento destacado de la obra." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0066.webp" alt="Obra teatral Histeria — momento destacado de la obra." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0071.jpg" aria-label="Ampliar fotografía 48">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0071.jpg" alt="Obra teatral Histeria — retrato escénico con iluminación cálida." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0071.webp" alt="Obra teatral Histeria — retrato escénico con iluminación cálida." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0077.jpg" aria-label="Ampliar fotografía 49">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0077.jpg" alt="Obra teatral Histeria — secuencia en el escenario." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0077.webp" alt="Obra teatral Histeria — secuencia en el escenario." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0083.jpg" aria-label="Ampliar fotografía 50">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0083.jpg" alt="Obra teatral Histeria — gesto y presencia escénica." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0083.webp" alt="Obra teatral Histeria — gesto y presencia escénica." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0084.jpg" aria-label="Ampliar fotografía 51">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0084.jpg" alt="Obra teatral Histeria — actuación en vivo." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0084.webp" alt="Obra teatral Histeria — actuación en vivo." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0097.jpg" aria-label="Ampliar fotografía 52">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0097.jpg" alt="Obra teatral Histeria — tramo final de la función." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0097.webp" alt="Obra teatral Histeria — tramo final de la función." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0098.jpg" aria-label="Ampliar fotografía 53">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0098.jpg" alt="Obra teatral Histeria — retrato final en escena." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0098.webp" alt="Obra teatral Histeria — retrato final en escena." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0135.jpg" aria-label="Ampliar fotografía 54">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0135.jpg" alt="Obra teatral Histeria — saludo y cierre en el escenario." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0135.webp" alt="Obra teatral Histeria — saludo y cierre en el escenario." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0136.jpg" aria-label="Ampliar fotografía 55">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0136.jpg" alt="Obra teatral Histeria — retrato del elenco en función." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0136.webp" alt="Obra teatral Histeria — retrato del elenco en función." loading="lazy" decoding="async">
             </button>
             <button class="photo-thumb" type="button" data-full="assets/audiovisuales/dragqueen-2022/MAR_0161.jpg" aria-label="Ampliar fotografía 56">
-              <img src="assets/audiovisuales/dragqueen-2022/MAR_0161.jpg" alt="Artista drag con vestido rojo brillante y guantes largos actúa sobre el escenario iluminado en tonos cálidos." loading="lazy" decoding="async">
+              <img src="assets/web/thumbs/audiovisuales/dragqueen-2022/MAR_0161.webp" alt="Artista drag con vestido rojo brillante y guantes largos actúa sobre el escenario iluminado en tonos cálidos." loading="lazy" decoding="async">
             </button>
           </div>
         </div>
@@ -1019,7 +1019,7 @@
 
 <!-- VISOR DE FOTOGRAFÍAS -->
 <dialog class="photo-viewer" id="photo-viewer" aria-label="Visor de fotografías">
-  <button type="button" class="viewer-close" aria-label="Cerrar fotografía"><img src="assets/cerrar.svg" alt=""></button>
+  <button type="button" class="viewer-close" aria-label="Cerrar fotografía"><img loading="lazy" decoding="async" src="assets/cerrar.svg" alt=""></button>
   <button type="button" class="viewer-nav viewer-prev" aria-label="Fotografía anterior"><span aria-hidden="true">‹</span></button>
   <figure class="viewer-figure">
     <img id="viewer-image" alt="">

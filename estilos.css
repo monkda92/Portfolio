@@ -119,7 +119,7 @@ ul{list-style:none}
 }
 
 /* ===== Sobre mí ===== */
-.about{min-height:657px;display:flex;align-items:center;padding:64px 0;background:#1a242c url(assets/fondo-presentacion.jpg) right top/cover;border-bottom:1px solid #ffffff0f}
+.about{min-height:657px;display:flex;align-items:center;padding:64px 0;background:#1a242c url(assets/web/fondo-presentacion.webp) right top/cover;border-bottom:1px solid #ffffff0f}
 .about h2{font-size:35px;font-weight:800;line-height:1.7;margin-bottom:12px}
 .about-text{max-width:663px;font-size:16px;line-height:22.75px}
 .about-text p+p{margin-top:22px}
@@ -159,7 +159,7 @@ ul{list-style:none}
 
 /* ===== Portafolio ===== */
 .work{position:relative;padding:64px 0;isolation:isolate;background:#050505}
-.work::before{content:"";position:absolute;inset:0;z-index:-1;background:url(assets/textura-plastico.jpg) center/cover;opacity:.45}
+.work::before{content:"";position:absolute;inset:0;z-index:-1;background:url(assets/web/textura-fondo.webp) center/cover;opacity:.45}
 .work-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
 .work-head h2{font-size:clamp(40px,6vw,64px);font-weight:800;line-height:.94;letter-spacing:-.035em;text-transform:uppercase}
 .work-head p{display:flex;align-items:center;gap:12px;font-size:11px;font-weight:600;color:#d4d4d8}
@@ -284,7 +284,7 @@ ul{list-style:none}
 .job time{font-size:10px;font-weight:600;color:var(--red-soft);white-space:nowrap}
 
 /* ===== Contacto ===== */
-.footer{position:relative;padding:90px 0 110px;isolation:isolate;background:url(assets/fondo-footer.png) center/cover}
+.footer{position:relative;padding:90px 0 110px;isolation:isolate;background:url(assets/web/fondo-footer.webp) center/cover}
 .f-top{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:center;gap:24px;padding-bottom:40px}
 .f-top h2{grid-column:1/span 4}
 .f-top p{grid-column:5/span 4}
@@ -383,7 +383,7 @@ details[open] summary img{transform:rotate(180deg)}
 
 /* Presentación: en pantallas estrechas el retrato va arriba y el texto debajo */
 @media (max-width:1150px){
-  .about{--foto:clamp(300px,62vw,540px);min-height:0;padding:calc(var(--foto) - 40px) 0 56px;background:linear-gradient(#1a242c00 calc(var(--foto) - 130px),#1a242c var(--foto)),#1a242c url(assets/fondo-presentacion.jpg) right 0 top 0/auto var(--foto) no-repeat}
+  .about{--foto:clamp(300px,62vw,540px);min-height:0;padding:calc(var(--foto) - 40px) 0 56px;background:linear-gradient(#1a242c00 calc(var(--foto) - 130px),#1a242c var(--foto)),#1a242c url(assets/web/fondo-presentacion.webp) right 0 top 0/auto var(--foto) no-repeat}
 }
 
 /* ===== Móvil ===== */
@@ -484,7 +484,7 @@ details[open] summary img{transform:rotate(180deg)}
   .tools .chip .figma{width:15px;height:15px}
   .tools .ia{height:27px}
 
-  .about{--foto:clamp(250px,78vw,320px);padding:calc(var(--foto) - 28px) 0 42px;background:linear-gradient(#1a242c00 calc(var(--foto) - 105px),#1a242c var(--foto)),#1a242c url(assets/fondo-presentacion.jpg) right 0 top 0/auto var(--foto) no-repeat}
+  .about{--foto:clamp(250px,78vw,320px);padding:calc(var(--foto) - 28px) 0 42px;background:linear-gradient(#1a242c00 calc(var(--foto) - 105px),#1a242c var(--foto)),#1a242c url(assets/web/fondo-presentacion.webp) right 0 top 0/auto var(--foto) no-repeat}
   .about h2{font-size:clamp(25px,7vw,30px);line-height:1.2;margin-bottom:16px;letter-spacing:-.5px}
   .about-text{font-size:14px;line-height:1.6}
   .about-text p+p{margin-top:16px}
