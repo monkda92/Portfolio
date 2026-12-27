@@ -197,48 +197,80 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowRight') showPhoto(activePhoto + 1);
 });
 
-// Ficha de infografía: pieza grande + datos del proyecto
+// Visor de infografías: navegación limitada al proyecto seleccionado.
 const infoViewer = document.getElementById('info-viewer');
 const ivFigure = infoViewer.querySelector('.iv-figure');
+const ivPrev = infoViewer.querySelector('.iv-prev');
+const ivNext = infoViewer.querySelector('.iv-next');
+let activeInfoGallery = [];
+let activeInfoIndex = 0;
+
+function renderInfoThumb(thumb) {
+  const { full, titulo, meta, proyecto, texto, link, embed } = thumb.dataset;
+  const img = document.getElementById('iv-img');
+  const frame = document.getElementById('iv-embed');
+  infoViewer.classList.toggle('is-embed', Boolean(embed));
+  img.hidden = Boolean(embed);
+  frame.hidden = !embed;
+  ivFigure.classList.remove('is-wide', 'is-zoomed');
+  if (embed) {
+    img.removeAttribute('src');
+    frame.title = titulo;
+    frame.src = embed;
+  } else {
+    frame.removeAttribute('src');
+    img.onload = () => ivFigure.classList.toggle('is-wide', img.naturalWidth > img.naturalHeight);
+    img.src = full;
+    img.alt = thumb.querySelector('img').alt;
+  }
+  document.getElementById('iv-titulo').textContent = titulo;
+  document.getElementById('iv-meta').textContent = meta;
+  document.getElementById('iv-proyecto').textContent = proyecto;
+  document.getElementById('iv-texto').textContent = texto;
+  document.getElementById('iv-link').href = link;
+  const credito = document.getElementById('iv-credito');
+  credito.textContent = thumb.dataset.credito || '';
+  credito.hidden = !thumb.dataset.credito;
+  ivPrev.hidden = activeInfoGallery.length < 2;
+  ivNext.hidden = activeInfoGallery.length < 2;
+}
+
+function showInfoThumb(index) {
+  if (!activeInfoGallery.length) return;
+  activeInfoIndex = (index + activeInfoGallery.length) % activeInfoGallery.length;
+  renderInfoThumb(activeInfoGallery[activeInfoIndex]);
+}
+
 document.querySelectorAll('.info-thumb').forEach(thumb => {
   thumb.addEventListener('click', () => {
-    const { full, titulo, meta, proyecto, texto, link } = thumb.dataset;
-    const img = document.getElementById('iv-img');
-    const frame = document.getElementById('iv-embed');
-    const { embed } = thumb.dataset;
-    infoViewer.classList.toggle('is-embed', Boolean(embed));
-    img.hidden = Boolean(embed);
-    frame.hidden = !embed;
-    ivFigure.classList.remove('is-wide');
-    if (embed) {
-      img.removeAttribute('src');
-      frame.title = titulo;
-      frame.src = embed;
-    } else {
-      frame.removeAttribute('src');
-      img.onload = () => ivFigure.classList.toggle('is-wide', img.naturalWidth > img.naturalHeight);
-      img.src = full;
-      img.alt = thumb.querySelector('img').alt;
-    }
-    document.getElementById('iv-titulo').textContent = titulo;
-    document.getElementById('iv-meta').textContent = meta;
-    document.getElementById('iv-proyecto').textContent = proyecto;
-    document.getElementById('iv-texto').textContent = texto;
-    document.getElementById('iv-link').href = link;
-    const credito = document.getElementById('iv-credito');
-    credito.textContent = thumb.dataset.credito || '';
-    credito.hidden = !thumb.dataset.credito;
-    ivFigure.classList.remove('is-zoomed');
+    const gallery = thumb.closest('.info-project-gallery');
+    activeInfoGallery = [...gallery.querySelectorAll('.info-thumb')];
+    showInfoThumb(activeInfoGallery.indexOf(thumb));
     openDialogSmooth(infoViewer);
   });
 });
+
+ivPrev.addEventListener('click', () => showInfoThumb(activeInfoIndex - 1));
+ivNext.addEventListener('click', () => showInfoThumb(activeInfoIndex + 1));
+
 document.getElementById('iv-img').addEventListener('click', () => {
   ivFigure.classList.toggle('is-zoomed');
-  // Al acercar, arrancar centrado en horizontal y desde arriba
+  // Al acercar, arrancar centrado en horizontal y desde arriba.
   ivFigure.scrollTo((ivFigure.scrollWidth - ivFigure.clientWidth) / 2, 0);
 });
 infoViewer.querySelector('.iv-close').addEventListener('click', () => closeDialogSmooth(infoViewer));
 infoViewer.addEventListener('cancel', e => {
   e.preventDefault();
   closeDialogSmooth(infoViewer);
+});
+document.addEventListener('keydown', e => {
+  if (!infoViewer.open || activeInfoGallery.length < 2) return;
+  if (e.key === 'ArrowLeft') {
+    e.preventDefault();
+    showInfoThumb(activeInfoIndex - 1);
+  }
+  if (e.key === 'ArrowRight') {
+    e.preventDefault();
+    showInfoThumb(activeInfoIndex + 1);
+  }
 });
