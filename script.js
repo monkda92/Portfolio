@@ -214,6 +214,9 @@ function renderInfoThumb(thumb) {
   infoViewer.classList.toggle('is-embed', Boolean(embed));
   infoViewer.classList.toggle('is-video', isVideo);
   video.pause();
+  video.muted = true;
+  video.defaultMuted = true;
+  video.autoplay = true;
   video.removeAttribute('src');
   video.load();
   img.hidden = Boolean(embed) || isVideo;
@@ -229,6 +232,12 @@ function renderInfoThumb(thumb) {
     img.removeAttribute('src');
     video.src = videoSrc;
     video.load();
+    const playRequest = video.play();
+    if (playRequest && typeof playRequest.catch === 'function') {
+      playRequest.catch(() => {
+        // Algunos navegadores pueden bloquear autoplay; los controles quedan disponibles.
+      });
+    }
   } else {
     frame.removeAttribute('src');
     video.removeAttribute('src');
