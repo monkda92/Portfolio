@@ -172,11 +172,11 @@
           <div class="c-top"><span class="num mono">03 / Digital</span><h3 class="c-title">UX/UI.</h3></div>
           <span class="c-bottom mono">3 proyectos<img src="assets/flecha-card-diseno.svg" alt=""></span>
         </article>
-        <article class="card c-info">
+        <button type="button" class="card c-info" data-open="modal-info" aria-haspopup="dialog">
           <img class="bg" src="assets/info-mapa-razeti-ajustada_mesa-de-trabajo-1-copia-4096x6886.jpeg" alt="">
-          <div class="c-top"><span class="num mono">04 / Data</span><h3 class="c-title">Infografía.</h3></div>
-          <span class="c-bottom mono">3 proyectos<img src="assets/flecha-card-data.svg" alt=""></span>
-        </article>
+          <span class="c-top"><span class="num mono">04 / Data</span><span class="c-title">Infografía.</span></span>
+          <span class="c-bottom mono">1 infografía<img src="assets/flecha-card-data.svg" alt=""></span>
+        </button>
       </div>
     </div>
   </section>
@@ -307,6 +307,45 @@
       <a class="see mono" href="https://www.connectas.org/especiales/olp/" target="_blank" rel="noopener">ver especial</a>
     </div>
   </div>
+</dialog>
+
+<!-- VENTANA: INFOGRAFÍA -->
+<dialog class="modal" id="modal-info" aria-labelledby="modal-info-title">
+  <div class="modal-head">
+    <img src="assets/info-mapa-razeti-ajustada_mesa-de-trabajo-1-copia-4096x6886.jpeg" alt="">
+    <button type="button" class="close" aria-label="Cerrar"><img src="assets/cerrar.svg" alt=""></button>
+    <div>
+      <h2 id="modal-info-title">Infografía.</h2>
+      <p>Periodismo de datos y visualización de información.</p>
+    </div>
+  </div>
+  <div class="info-grid">
+    <!-- Para sumar una infografía, copia este botón y cambia sus datos -->
+    <button type="button" class="info-thumb"
+      data-full="assets/info-mapa-razeti-ajustada_mesa-de-trabajo-1-copia-4096x6886.jpeg"
+      data-titulo="Respuesta tardía"
+      data-meta="2022 · ARI y CONNECTAS"
+      data-proyecto="Hospitales en Venezuela, inseguridad hasta los huesos"
+      data-texto="Mapa de la cercanía entre el Instituto de Oncología Dr. Luis Razetti y sedes militares y policiales, frente a la respuesta lenta que denuncia el personal de salud."
+      data-link="https://www.connectas.org/especiales/hospitales-en-venezuela/">
+      <img src="assets/info-mapa-razeti-ajustada_mesa-de-trabajo-1-copia-4096x6886.jpeg" alt="Infografía Respuesta tardía." loading="lazy" decoding="async">
+      <span>Respuesta tardía</span>
+    </button>
+  </div>
+</dialog>
+
+<!-- FICHA DE INFOGRAFÍA: pieza a la izquierda, proyecto y enlace a la derecha -->
+<dialog class="info-viewer" id="info-viewer" aria-labelledby="iv-titulo">
+  <button type="button" class="viewer-close iv-close" aria-label="Cerrar"><img src="assets/cerrar.svg" alt=""></button>
+  <div class="iv-figure"><img id="iv-img" alt="" title="Clic para acercar o alejar"></div>
+  <aside class="iv-info">
+    <p class="meta mono" id="iv-meta"></p>
+    <h3 id="iv-titulo"></h3>
+    <p id="iv-texto"></p>
+    <p class="iv-label mono">Proyecto</p>
+    <p class="iv-proyecto" id="iv-proyecto"></p>
+    <a class="article-source mono" id="iv-link" target="_blank" rel="noopener">Ver el especial ↗</a>
+  </aside>
 </dialog>
 
 <!-- VENTANA: AUDIOVISUALES -->

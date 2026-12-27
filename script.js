@@ -196,3 +196,28 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft') showPhoto(activePhoto - 1);
   if (e.key === 'ArrowRight') showPhoto(activePhoto + 1);
 });
+
+// Ficha de infografía: pieza grande + datos del proyecto
+const infoViewer = document.getElementById('info-viewer');
+const ivFigure = infoViewer.querySelector('.iv-figure');
+document.querySelectorAll('.info-thumb').forEach(thumb => {
+  thumb.addEventListener('click', () => {
+    const { full, titulo, meta, proyecto, texto, link } = thumb.dataset;
+    const img = document.getElementById('iv-img');
+    img.src = full;
+    img.alt = thumb.querySelector('img').alt;
+    document.getElementById('iv-titulo').textContent = titulo;
+    document.getElementById('iv-meta').textContent = meta;
+    document.getElementById('iv-proyecto').textContent = proyecto;
+    document.getElementById('iv-texto').textContent = texto;
+    document.getElementById('iv-link').href = link;
+    ivFigure.classList.remove('is-zoomed');
+    openDialogSmooth(infoViewer);
+  });
+});
+document.getElementById('iv-img').addEventListener('click', () => ivFigure.classList.toggle('is-zoomed'));
+infoViewer.querySelector('.iv-close').addEventListener('click', () => closeDialogSmooth(infoViewer));
+infoViewer.addEventListener('cancel', e => {
+  e.preventDefault();
+  closeDialogSmooth(infoViewer);
+});
