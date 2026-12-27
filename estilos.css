@@ -112,11 +112,24 @@ ul{list-style:none}
   z-index:30;
 }
 .tools li[data-tooltip]:hover::after,
-.tools li[data-tooltip]:hover::before{
+.tools li[data-tooltip]:hover::before,
+.tools li[data-tooltip]:focus::after,
+.tools li[data-tooltip]:focus::before{
   opacity:1;
   visibility:visible;
   transform:translateX(-50%) translateY(0);
 }
+
+/* Barra de dominio: trazo alrededor de cada programa */
+.tools .chip>span[aria-hidden]{display:grid;place-items:center}
+.tools .ring{position:absolute;left:-5px;top:-5px;width:calc(100% + 10px);height:calc(100% + 10px);fill:none;stroke:var(--c);stroke-width:2.2;pointer-events:none;opacity:0;transition:opacity .25s var(--ease-flow)}
+.tools .ring-track{opacity:.22}
+.tools .ring-fill{stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset .9s var(--ease-flow)}
+.tools .chip:hover .ring,.tools .chip:focus .ring{opacity:1}
+.tools .chip:hover .ring-fill,.tools .chip:focus .ring-fill{stroke-dashoffset:calc(100 - var(--p))}
+.tools .chip:focus{outline:none}
+.tools .chip:focus-visible{outline:2px solid #fff;outline-offset:7px}
+@media (prefers-reduced-motion:reduce){.tools .ring-fill{transition:none}}
 
 /* ===== Sobre mí ===== */
 .about{min-height:657px;display:flex;align-items:center;padding:64px 0;background:#1a242c url(assets/web/fondo-presentacion.webp) right top/cover;border-bottom:1px solid #ffffff0f}
