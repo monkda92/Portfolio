@@ -62,13 +62,14 @@ ul{list-style:none}
 .skills-tags i{color:#52525b;font-style:normal;margin-inline:6px}
 .tools{display:flex;align-items:center;justify-content:center;gap:15px;flex-wrap:wrap;padding-inline:24px;border-inline:1px solid var(--line)}
 .tools li.chip{transition:transform .28s var(--ease-flow)}
+.tools li[data-tooltip]{min-width:48px;min-height:48px;display:grid;place-items:center;cursor:pointer;touch-action:manipulation}
 .tools li.chip:hover{transform:translateY(-2px)}
-.tools li>img{height:27px;width:auto}
+.tools li>img{height:32px;width:auto}
 .tools .corte{display:none}
-.tools .chip{width:42px;height:42px;display:grid;place-items:center;border-radius:7px;background:#101010;border:1px solid color-mix(in srgb,var(--c) 35%,transparent);color:var(--c);font-weight:700;font-size:13.6px;transition:transform .28s var(--ease-flow),border-color .28s var(--ease-flow),background-color .28s var(--ease-flow),box-shadow .28s var(--ease-flow)}
+.tools .chip{width:52px;height:52px;display:grid;place-items:center;border-radius:7px;background:#101010;border:1px solid color-mix(in srgb,var(--c) 35%,transparent);color:var(--c);font-weight:700;font-size:13.6px;transition:transform .28s var(--ease-flow),border-color .28s var(--ease-flow),background-color .28s var(--ease-flow),box-shadow .28s var(--ease-flow)}
 .tools .chip:hover{border-color:color-mix(in srgb,var(--c) 75%,transparent);background:#17171b;box-shadow:0 6px 16px color-mix(in srgb,var(--c) 18%,transparent)}
-.tools .chip .figma{width:16px;height:16px}
-.tools .ia{height:31px}
+.tools .chip .figma{width:20px;height:20px}
+.tools .ia{height:36px}
 
 /* Tooltips informativos en App Skills (solo hover, no clicables) */
 .tools li[data-tooltip]{position:relative;cursor:default;user-select:none}
@@ -492,14 +493,14 @@ details[open] summary img{transform:rotate(180deg)}
   .skills{padding:18px 14px;min-height:0}
   .skills-in{width:100%;gap:12px}
   .skills-label,.skills-tags{font-size:9px;text-align:center}
-  .tools{width:100%;gap:9px 10px;justify-content:center;padding:0 4px}
+  .tools{width:100%;gap:10px 12px;justify-content:center;padding:0 4px}
   /* En móvil, UX/UI abre la segunda fila junto a XD, Figma e IA */
   .tools .corte{display:block;flex-basis:100%;height:0}
   .tools .corte~li{margin-top:-9px}
-  .tools li>img{height:24px}
-  .tools .chip{width:36px;height:36px;font-size:12px}
-  .tools .chip .figma{width:15px;height:15px}
-  .tools .ia{height:27px}
+  .tools li>img{height:30px}
+  .tools .chip{width:48px;height:48px;font-size:15px}
+  .tools .chip .figma{width:19px;height:19px}
+  .tools .ia{height:33px}
 
   .about{--foto:clamp(250px,78vw,320px);padding:calc(var(--foto) - 28px) 0 42px;background:linear-gradient(#1a242c00 calc(var(--foto) - 105px),#1a242c var(--foto)),#1a242c url(assets/web/fondo-presentacion.webp) right 0 top 0/auto var(--foto) no-repeat}
   .about h2{font-size:clamp(25px,7vw,30px);line-height:1.2;margin-bottom:16px;letter-spacing:-.5px}
@@ -923,5 +924,5 @@ body:has(.info-viewer[open]){overflow:hidden}
   .jobs .hint span{margin-right:8px}
   .jobs hr{margin-inline:auto}
   .logos button:last-child:nth-child(3n+1){grid-column:2}
-  .job{justify-items:center;text-align:center}
+  .job{justify-items:start;text-align:left}
 }
