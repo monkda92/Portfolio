@@ -915,14 +915,9 @@ body:has(.info-viewer[open]){overflow:hidden}
   .cookie-btn{padding:12px 8px;font-size:9px}
 }
 
-/* Móvil: Experiencia laboral centrada, con título y subtítulo en una línea */
+/* Móvil: Experiencia mantiene la alineación izquierda de la sección Premios */
 @media (max-width:640px){
-  .jobs .side{align-items:center;text-align:center}
-  .jobs .side br{display:none}
-  .jobs .side h2{white-space:nowrap;font-size:clamp(24px,7.4vw,32px)}
-  .jobs .hint{display:block;white-space:nowrap;font-size:clamp(9px,2.8vw,12px)}
-  .jobs .hint span{margin-right:8px}
-  .jobs hr{margin-inline:auto}
+  .jobs .side{align-items:flex-start;text-align:left}
   .logos button:last-child:nth-child(3n+1){grid-column:2}
   .job{justify-items:start;text-align:left}
 }
