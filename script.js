@@ -182,7 +182,7 @@ const viewerImage = document.getElementById('viewer-image');
 const viewerCount = document.getElementById('viewer-count');
 const viewerPrev = document.querySelector('.viewer-prev');
 const viewerNext = document.querySelector('.viewer-next');
-const viewerClose = document.querySelector('.viewer-close');
+const viewerClose = photoViewer.querySelector('.viewer-close');
 let activeGallery = [];
 let activePhoto = 0;
 
