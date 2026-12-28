@@ -248,12 +248,15 @@ let activeInfoGallery = [];
 let activeInfoIndex = 0;
 
 function renderInfoThumb(thumb) {
-  const { full, titulo, meta, proyecto, texto, link, embed, video: videoSrc } = thumb.dataset;
+  const { full, titulo, meta, proyecto, texto, link, embed, ratio, video: videoSrc } = thumb.dataset;
   const img = document.getElementById('iv-img');
   const frame = document.getElementById('iv-embed');
   const video = document.getElementById('iv-video');
   const isVideo = Boolean(videoSrc);
+  const ratioParts = ratio ? ratio.split('/').map(Number) : [];
+  const hasEmbedRatio = Boolean(embed && ratioParts.length === 2 && ratioParts.every(value => Number.isFinite(value) && value > 0));
   infoViewer.classList.toggle('is-embed', Boolean(embed));
+  infoViewer.classList.toggle('is-ratio-embed', hasEmbedRatio);
   infoViewer.classList.toggle('is-video', isVideo);
   video.pause();
   video.muted = true;
@@ -267,6 +270,7 @@ function renderInfoThumb(thumb) {
   ivFigure.classList.remove('is-wide', 'is-zoomed');
   if (embed) {
     img.removeAttribute('src');
+    frame.style.aspectRatio = hasEmbedRatio ? `${ratioParts[0]} / ${ratioParts[1]}` : '';
     frame.title = titulo;
     frame.src = embed;
   } else if (isVideo) {
