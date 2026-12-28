@@ -911,9 +911,10 @@ body:has(.info-viewer[open]){overflow:hidden}
 .cookie-settings{padding:4px 0;border:0;color:#a8a8a8;font-size:9px}
 .cookie-settings:hover{background:transparent;color:#fff}
 @media(max-width:700px){
-  .cookie-consent{left:12px;right:12px;bottom:12px;display:block;padding:18px;border-radius:10px}
-  .cookie-consent-actions{margin-top:16px;display:grid;grid-template-columns:1fr 1fr}
-  .cookie-btn{padding:12px 8px;font-size:9px}
+  .cookie-consent{left:12px;right:12px;bottom:12px;display:block;min-width:0;padding:18px;border-radius:10px}
+  .cookie-consent-copy,.cookie-consent-actions{min-width:0}
+  .cookie-consent-actions{margin-top:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cookie-btn{width:100%;min-width:0;padding:12px 6px;font-size:9px;line-height:1.35;text-align:center;overflow-wrap:anywhere}
 }
 
 /* Móvil: Experiencia mantiene la alineación izquierda de la sección Premios */
