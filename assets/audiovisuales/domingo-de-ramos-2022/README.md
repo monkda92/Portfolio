@@ -18,4 +18,4 @@ Subir aquí la selección final de fotografías y/o videos de la cobertura.
 - Si se incluyen videos, colocarlos en esta misma carpeta y usar nombres descriptivos con extensión `.mp4`.
 - No subir archivos de prueba, duplicados ni versiones sin seleccionar.
 
-**Pendiente:** incorporar los recursos finales a la galería de Audiovisuales y definir la imagen de portada a partir de la selección.
+**Integración:** proyecto incorporado a la galería de Audiovisuales del portafolio, con 20 fotografías WebP y enlace al reportaje de El Diario.
